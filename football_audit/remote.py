@@ -4,14 +4,38 @@ import io
 import os
 import urllib.request
 
+DEFAULT_BUDGET_BYTES = 32 * 1024 * 1024  # Enough for the directory and one compressed label.
+
 
 class RangeReader(io.BufferedIOBase):
-    def __init__(self, url: str, size: int) -> None:
+    def __init__(self, url: str, size: int, budget_bytes: int = DEFAULT_BUDGET_BYTES) -> None:
         super().__init__()
         self.url = url
         self.size = size
         self.position = 0
-        self.remaining = 32 * 1024 * 1024  # Enough for the directory and one compressed label.
+        self.budget_bytes = budget_bytes
+        self.remaining = budget_bytes
+        self._cache_start = 0
+        self._cache = b""
+
+    @property
+    def transferred(self) -> int:
+        """Bytes requested from the server so far."""
+        return self.budget_bytes - self.remaining
+
+    def prefetch(self, start: int, length: int) -> None:
+        """Fetch one block in a single request so later small reads inside it cost nothing."""
+        length = min(length, self.size - start)
+        if length <= 0:
+            return
+        saved = self.position
+        self.position = start
+        try:
+            self._cache = b""
+            block = self._fetch(length)
+        finally:
+            self.position = saved
+        self._cache_start, self._cache = start, block
 
     def seekable(self) -> bool:
         return True
@@ -43,8 +67,18 @@ class RangeReader(io.BufferedIOBase):
         length = available if size is None or size < 0 else min(size, available)
         if length == 0:
             return b""
+        offset = self.position - self._cache_start
+        if 0 <= offset and offset + length <= len(self._cache):
+            self.position += length
+            return self._cache[offset : offset + length]
+        return self._fetch(length)
+
+    def _fetch(self, length: int) -> bytes:
         if length > self.remaining:
-            raise ValueError("Archive request exceeds the 32 MiB transfer budget")
+            raise ValueError(
+                f"Archive request exceeds the {self.budget_bytes // (1024 * 1024)} MiB "
+                "transfer budget"
+            )
         start = self.position
         end = start + length - 1
         # The host redirects to a signed URL. Give each range a distinct cache key.

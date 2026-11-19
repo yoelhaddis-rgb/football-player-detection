@@ -1,0 +1,2911 @@
+{
+  "frames": [
+    {
+      "clip_id": "SNGS-021",
+      "file_name": "000038.jpg",
+      "image_id": "2021000038"
+    },
+    {
+      "clip_id": "SNGS-021",
+      "file_name": "000113.jpg",
+      "image_id": "2021000113"
+    },
+    {
+      "clip_id": "SNGS-021",
+      "file_name": "000188.jpg",
+      "image_id": "2021000188"
+    },
+    {
+      "clip_id": "SNGS-021",
+      "file_name": "000263.jpg",
+      "image_id": "2021000263"
+    },
+    {
+      "clip_id": "SNGS-021",
+      "file_name": "000338.jpg",
+      "image_id": "2021000338"
+    },
+    {
+      "clip_id": "SNGS-021",
+      "file_name": "000413.jpg",
+      "image_id": "2021000413"
+    },
+    {
+      "clip_id": "SNGS-021",
+      "file_name": "000488.jpg",
+      "image_id": "2021000488"
+    },
+    {
+      "clip_id": "SNGS-021",
+      "file_name": "000563.jpg",
+      "image_id": "2021000563"
+    },
+    {
+      "clip_id": "SNGS-021",
+      "file_name": "000638.jpg",
+      "image_id": "2021000638"
+    },
+    {
+      "clip_id": "SNGS-021",
+      "file_name": "000713.jpg",
+      "image_id": "2021000713"
+    },
+    {
+      "clip_id": "SNGS-022",
+      "file_name": "000038.jpg",
+      "image_id": "2022000038"
+    },
+    {
+      "clip_id": "SNGS-022",
+      "file_name": "000113.jpg",
+      "image_id": "2022000113"
+    },
+    {
+      "clip_id": "SNGS-022",
+      "file_name": "000188.jpg",
+      "image_id": "2022000188"
+    },
+    {
+      "clip_id": "SNGS-022",
+      "file_name": "000263.jpg",
+      "image_id": "2022000263"
+    },
+    {
+      "clip_id": "SNGS-022",
+      "file_name": "000338.jpg",
+      "image_id": "2022000338"
+    },
+    {
+      "clip_id": "SNGS-022",
+      "file_name": "000413.jpg",
+      "image_id": "2022000413"
+    },
+    {
+      "clip_id": "SNGS-022",
+      "file_name": "000488.jpg",
+      "image_id": "2022000488"
+    },
+    {
+      "clip_id": "SNGS-022",
+      "file_name": "000563.jpg",
+      "image_id": "2022000563"
+    },
+    {
+      "clip_id": "SNGS-022",
+      "file_name": "000638.jpg",
+      "image_id": "2022000638"
+    },
+    {
+      "clip_id": "SNGS-022",
+      "file_name": "000713.jpg",
+      "image_id": "2022000713"
+    },
+    {
+      "clip_id": "SNGS-023",
+      "file_name": "000038.jpg",
+      "image_id": "2023000038"
+    },
+    {
+      "clip_id": "SNGS-023",
+      "file_name": "000113.jpg",
+      "image_id": "2023000113"
+    },
+    {
+      "clip_id": "SNGS-023",
+      "file_name": "000188.jpg",
+      "image_id": "2023000188"
+    },
+    {
+      "clip_id": "SNGS-023",
+      "file_name": "000263.jpg",
+      "image_id": "2023000263"
+    },
+    {
+      "clip_id": "SNGS-023",
+      "file_name": "000338.jpg",
+      "image_id": "2023000338"
+    },
+    {
+      "clip_id": "SNGS-023",
+      "file_name": "000413.jpg",
+      "image_id": "2023000413"
+    },
+    {
+      "clip_id": "SNGS-023",
+      "file_name": "000488.jpg",
+      "image_id": "2023000488"
+    },
+    {
+      "clip_id": "SNGS-023",
+      "file_name": "000563.jpg",
+      "image_id": "2023000563"
+    },
+    {
+      "clip_id": "SNGS-023",
+      "file_name": "000638.jpg",
+      "image_id": "2023000638"
+    },
+    {
+      "clip_id": "SNGS-023",
+      "file_name": "000713.jpg",
+      "image_id": "2023000713"
+    },
+    {
+      "clip_id": "SNGS-024",
+      "file_name": "000038.jpg",
+      "image_id": "2024000038"
+    },
+    {
+      "clip_id": "SNGS-024",
+      "file_name": "000113.jpg",
+      "image_id": "2024000113"
+    },
+    {
+      "clip_id": "SNGS-024",
+      "file_name": "000188.jpg",
+      "image_id": "2024000188"
+    },
+    {
+      "clip_id": "SNGS-024",
+      "file_name": "000263.jpg",
+      "image_id": "2024000263"
+    },
+    {
+      "clip_id": "SNGS-024",
+      "file_name": "000338.jpg",
+      "image_id": "2024000338"
+    },
+    {
+      "clip_id": "SNGS-024",
+      "file_name": "000413.jpg",
+      "image_id": "2024000413"
+    },
+    {
+      "clip_id": "SNGS-024",
+      "file_name": "000488.jpg",
+      "image_id": "2024000488"
+    },
+    {
+      "clip_id": "SNGS-024",
+      "file_name": "000563.jpg",
+      "image_id": "2024000563"
+    },
+    {
+      "clip_id": "SNGS-024",
+      "file_name": "000638.jpg",
+      "image_id": "2024000638"
+    },
+    {
+      "clip_id": "SNGS-024",
+      "file_name": "000713.jpg",
+      "image_id": "2024000713"
+    },
+    {
+      "clip_id": "SNGS-025",
+      "file_name": "000038.jpg",
+      "image_id": "2025000038"
+    },
+    {
+      "clip_id": "SNGS-025",
+      "file_name": "000113.jpg",
+      "image_id": "2025000113"
+    },
+    {
+      "clip_id": "SNGS-025",
+      "file_name": "000188.jpg",
+      "image_id": "2025000188"
+    },
+    {
+      "clip_id": "SNGS-025",
+      "file_name": "000263.jpg",
+      "image_id": "2025000263"
+    },
+    {
+      "clip_id": "SNGS-025",
+      "file_name": "000338.jpg",
+      "image_id": "2025000338"
+    },
+    {
+      "clip_id": "SNGS-025",
+      "file_name": "000413.jpg",
+      "image_id": "2025000413"
+    },
+    {
+      "clip_id": "SNGS-025",
+      "file_name": "000488.jpg",
+      "image_id": "2025000488"
+    },
+    {
+      "clip_id": "SNGS-025",
+      "file_name": "000563.jpg",
+      "image_id": "2025000563"
+    },
+    {
+      "clip_id": "SNGS-025",
+      "file_name": "000638.jpg",
+      "image_id": "2025000638"
+    },
+    {
+      "clip_id": "SNGS-025",
+      "file_name": "000713.jpg",
+      "image_id": "2025000713"
+    },
+    {
+      "clip_id": "SNGS-026",
+      "file_name": "000038.jpg",
+      "image_id": "2026000038"
+    },
+    {
+      "clip_id": "SNGS-026",
+      "file_name": "000113.jpg",
+      "image_id": "2026000113"
+    },
+    {
+      "clip_id": "SNGS-026",
+      "file_name": "000188.jpg",
+      "image_id": "2026000188"
+    },
+    {
+      "clip_id": "SNGS-026",
+      "file_name": "000263.jpg",
+      "image_id": "2026000263"
+    },
+    {
+      "clip_id": "SNGS-026",
+      "file_name": "000338.jpg",
+      "image_id": "2026000338"
+    },
+    {
+      "clip_id": "SNGS-026",
+      "file_name": "000413.jpg",
+      "image_id": "2026000413"
+    },
+    {
+      "clip_id": "SNGS-026",
+      "file_name": "000488.jpg",
+      "image_id": "2026000488"
+    },
+    {
+      "clip_id": "SNGS-026",
+      "file_name": "000563.jpg",
+      "image_id": "2026000563"
+    },
+    {
+      "clip_id": "SNGS-026",
+      "file_name": "000638.jpg",
+      "image_id": "2026000638"
+    },
+    {
+      "clip_id": "SNGS-026",
+      "file_name": "000713.jpg",
+      "image_id": "2026000713"
+    },
+    {
+      "clip_id": "SNGS-027",
+      "file_name": "000038.jpg",
+      "image_id": "2027000038"
+    },
+    {
+      "clip_id": "SNGS-027",
+      "file_name": "000113.jpg",
+      "image_id": "2027000113"
+    },
+    {
+      "clip_id": "SNGS-027",
+      "file_name": "000188.jpg",
+      "image_id": "2027000188"
+    },
+    {
+      "clip_id": "SNGS-027",
+      "file_name": "000263.jpg",
+      "image_id": "2027000263"
+    },
+    {
+      "clip_id": "SNGS-027",
+      "file_name": "000338.jpg",
+      "image_id": "2027000338"
+    },
+    {
+      "clip_id": "SNGS-027",
+      "file_name": "000413.jpg",
+      "image_id": "2027000413"
+    },
+    {
+      "clip_id": "SNGS-027",
+      "file_name": "000488.jpg",
+      "image_id": "2027000488"
+    },
+    {
+      "clip_id": "SNGS-027",
+      "file_name": "000563.jpg",
+      "image_id": "2027000563"
+    },
+    {
+      "clip_id": "SNGS-027",
+      "file_name": "000638.jpg",
+      "image_id": "2027000638"
+    },
+    {
+      "clip_id": "SNGS-027",
+      "file_name": "000713.jpg",
+      "image_id": "2027000713"
+    },
+    {
+      "clip_id": "SNGS-028",
+      "file_name": "000038.jpg",
+      "image_id": "2028000038"
+    },
+    {
+      "clip_id": "SNGS-028",
+      "file_name": "000113.jpg",
+      "image_id": "2028000113"
+    },
+    {
+      "clip_id": "SNGS-028",
+      "file_name": "000188.jpg",
+      "image_id": "2028000188"
+    },
+    {
+      "clip_id": "SNGS-028",
+      "file_name": "000263.jpg",
+      "image_id": "2028000263"
+    },
+    {
+      "clip_id": "SNGS-028",
+      "file_name": "000338.jpg",
+      "image_id": "2028000338"
+    },
+    {
+      "clip_id": "SNGS-028",
+      "file_name": "000413.jpg",
+      "image_id": "2028000413"
+    },
+    {
+      "clip_id": "SNGS-028",
+      "file_name": "000488.jpg",
+      "image_id": "2028000488"
+    },
+    {
+      "clip_id": "SNGS-028",
+      "file_name": "000563.jpg",
+      "image_id": "2028000563"
+    },
+    {
+      "clip_id": "SNGS-028",
+      "file_name": "000638.jpg",
+      "image_id": "2028000638"
+    },
+    {
+      "clip_id": "SNGS-028",
+      "file_name": "000713.jpg",
+      "image_id": "2028000713"
+    },
+    {
+      "clip_id": "SNGS-029",
+      "file_name": "000038.jpg",
+      "image_id": "2029000038"
+    },
+    {
+      "clip_id": "SNGS-029",
+      "file_name": "000113.jpg",
+      "image_id": "2029000113"
+    },
+    {
+      "clip_id": "SNGS-029",
+      "file_name": "000188.jpg",
+      "image_id": "2029000188"
+    },
+    {
+      "clip_id": "SNGS-029",
+      "file_name": "000263.jpg",
+      "image_id": "2029000263"
+    },
+    {
+      "clip_id": "SNGS-029",
+      "file_name": "000338.jpg",
+      "image_id": "2029000338"
+    },
+    {
+      "clip_id": "SNGS-029",
+      "file_name": "000413.jpg",
+      "image_id": "2029000413"
+    },
+    {
+      "clip_id": "SNGS-029",
+      "file_name": "000488.jpg",
+      "image_id": "2029000488"
+    },
+    {
+      "clip_id": "SNGS-029",
+      "file_name": "000563.jpg",
+      "image_id": "2029000563"
+    },
+    {
+      "clip_id": "SNGS-029",
+      "file_name": "000638.jpg",
+      "image_id": "2029000638"
+    },
+    {
+      "clip_id": "SNGS-029",
+      "file_name": "000713.jpg",
+      "image_id": "2029000713"
+    },
+    {
+      "clip_id": "SNGS-030",
+      "file_name": "000038.jpg",
+      "image_id": "2030000038"
+    },
+    {
+      "clip_id": "SNGS-030",
+      "file_name": "000113.jpg",
+      "image_id": "2030000113"
+    },
+    {
+      "clip_id": "SNGS-030",
+      "file_name": "000188.jpg",
+      "image_id": "2030000188"
+    },
+    {
+      "clip_id": "SNGS-030",
+      "file_name": "000263.jpg",
+      "image_id": "2030000263"
+    },
+    {
+      "clip_id": "SNGS-030",
+      "file_name": "000338.jpg",
+      "image_id": "2030000338"
+    },
+    {
+      "clip_id": "SNGS-030",
+      "file_name": "000413.jpg",
+      "image_id": "2030000413"
+    },
+    {
+      "clip_id": "SNGS-030",
+      "file_name": "000488.jpg",
+      "image_id": "2030000488"
+    },
+    {
+      "clip_id": "SNGS-030",
+      "file_name": "000563.jpg",
+      "image_id": "2030000563"
+    },
+    {
+      "clip_id": "SNGS-030",
+      "file_name": "000638.jpg",
+      "image_id": "2030000638"
+    },
+    {
+      "clip_id": "SNGS-030",
+      "file_name": "000713.jpg",
+      "image_id": "2030000713"
+    },
+    {
+      "clip_id": "SNGS-031",
+      "file_name": "000038.jpg",
+      "image_id": "2031000038"
+    },
+    {
+      "clip_id": "SNGS-031",
+      "file_name": "000113.jpg",
+      "image_id": "2031000113"
+    },
+    {
+      "clip_id": "SNGS-031",
+      "file_name": "000188.jpg",
+      "image_id": "2031000188"
+    },
+    {
+      "clip_id": "SNGS-031",
+      "file_name": "000263.jpg",
+      "image_id": "2031000263"
+    },
+    {
+      "clip_id": "SNGS-031",
+      "file_name": "000338.jpg",
+      "image_id": "2031000338"
+    },
+    {
+      "clip_id": "SNGS-031",
+      "file_name": "000413.jpg",
+      "image_id": "2031000413"
+    },
+    {
+      "clip_id": "SNGS-031",
+      "file_name": "000488.jpg",
+      "image_id": "2031000488"
+    },
+    {
+      "clip_id": "SNGS-031",
+      "file_name": "000563.jpg",
+      "image_id": "2031000563"
+    },
+    {
+      "clip_id": "SNGS-031",
+      "file_name": "000638.jpg",
+      "image_id": "2031000638"
+    },
+    {
+      "clip_id": "SNGS-031",
+      "file_name": "000713.jpg",
+      "image_id": "2031000713"
+    },
+    {
+      "clip_id": "SNGS-032",
+      "file_name": "000038.jpg",
+      "image_id": "2032000038"
+    },
+    {
+      "clip_id": "SNGS-032",
+      "file_name": "000113.jpg",
+      "image_id": "2032000113"
+    },
+    {
+      "clip_id": "SNGS-032",
+      "file_name": "000188.jpg",
+      "image_id": "2032000188"
+    },
+    {
+      "clip_id": "SNGS-032",
+      "file_name": "000263.jpg",
+      "image_id": "2032000263"
+    },
+    {
+      "clip_id": "SNGS-032",
+      "file_name": "000338.jpg",
+      "image_id": "2032000338"
+    },
+    {
+      "clip_id": "SNGS-032",
+      "file_name": "000413.jpg",
+      "image_id": "2032000413"
+    },
+    {
+      "clip_id": "SNGS-032",
+      "file_name": "000488.jpg",
+      "image_id": "2032000488"
+    },
+    {
+      "clip_id": "SNGS-032",
+      "file_name": "000563.jpg",
+      "image_id": "2032000563"
+    },
+    {
+      "clip_id": "SNGS-032",
+      "file_name": "000638.jpg",
+      "image_id": "2032000638"
+    },
+    {
+      "clip_id": "SNGS-032",
+      "file_name": "000713.jpg",
+      "image_id": "2032000713"
+    },
+    {
+      "clip_id": "SNGS-033",
+      "file_name": "000038.jpg",
+      "image_id": "2033000038"
+    },
+    {
+      "clip_id": "SNGS-033",
+      "file_name": "000113.jpg",
+      "image_id": "2033000113"
+    },
+    {
+      "clip_id": "SNGS-033",
+      "file_name": "000188.jpg",
+      "image_id": "2033000188"
+    },
+    {
+      "clip_id": "SNGS-033",
+      "file_name": "000263.jpg",
+      "image_id": "2033000263"
+    },
+    {
+      "clip_id": "SNGS-033",
+      "file_name": "000338.jpg",
+      "image_id": "2033000338"
+    },
+    {
+      "clip_id": "SNGS-033",
+      "file_name": "000413.jpg",
+      "image_id": "2033000413"
+    },
+    {
+      "clip_id": "SNGS-033",
+      "file_name": "000488.jpg",
+      "image_id": "2033000488"
+    },
+    {
+      "clip_id": "SNGS-033",
+      "file_name": "000563.jpg",
+      "image_id": "2033000563"
+    },
+    {
+      "clip_id": "SNGS-033",
+      "file_name": "000638.jpg",
+      "image_id": "2033000638"
+    },
+    {
+      "clip_id": "SNGS-033",
+      "file_name": "000713.jpg",
+      "image_id": "2033000713"
+    },
+    {
+      "clip_id": "SNGS-034",
+      "file_name": "000038.jpg",
+      "image_id": "2034000038"
+    },
+    {
+      "clip_id": "SNGS-034",
+      "file_name": "000113.jpg",
+      "image_id": "2034000113"
+    },
+    {
+      "clip_id": "SNGS-034",
+      "file_name": "000188.jpg",
+      "image_id": "2034000188"
+    },
+    {
+      "clip_id": "SNGS-034",
+      "file_name": "000263.jpg",
+      "image_id": "2034000263"
+    },
+    {
+      "clip_id": "SNGS-034",
+      "file_name": "000338.jpg",
+      "image_id": "2034000338"
+    },
+    {
+      "clip_id": "SNGS-034",
+      "file_name": "000413.jpg",
+      "image_id": "2034000413"
+    },
+    {
+      "clip_id": "SNGS-034",
+      "file_name": "000488.jpg",
+      "image_id": "2034000488"
+    },
+    {
+      "clip_id": "SNGS-034",
+      "file_name": "000563.jpg",
+      "image_id": "2034000563"
+    },
+    {
+      "clip_id": "SNGS-034",
+      "file_name": "000638.jpg",
+      "image_id": "2034000638"
+    },
+    {
+      "clip_id": "SNGS-034",
+      "file_name": "000713.jpg",
+      "image_id": "2034000713"
+    },
+    {
+      "clip_id": "SNGS-035",
+      "file_name": "000038.jpg",
+      "image_id": "2035000038"
+    },
+    {
+      "clip_id": "SNGS-035",
+      "file_name": "000113.jpg",
+      "image_id": "2035000113"
+    },
+    {
+      "clip_id": "SNGS-035",
+      "file_name": "000188.jpg",
+      "image_id": "2035000188"
+    },
+    {
+      "clip_id": "SNGS-035",
+      "file_name": "000263.jpg",
+      "image_id": "2035000263"
+    },
+    {
+      "clip_id": "SNGS-035",
+      "file_name": "000338.jpg",
+      "image_id": "2035000338"
+    },
+    {
+      "clip_id": "SNGS-035",
+      "file_name": "000413.jpg",
+      "image_id": "2035000413"
+    },
+    {
+      "clip_id": "SNGS-035",
+      "file_name": "000488.jpg",
+      "image_id": "2035000488"
+    },
+    {
+      "clip_id": "SNGS-035",
+      "file_name": "000563.jpg",
+      "image_id": "2035000563"
+    },
+    {
+      "clip_id": "SNGS-035",
+      "file_name": "000638.jpg",
+      "image_id": "2035000638"
+    },
+    {
+      "clip_id": "SNGS-035",
+      "file_name": "000713.jpg",
+      "image_id": "2035000713"
+    },
+    {
+      "clip_id": "SNGS-036",
+      "file_name": "000038.jpg",
+      "image_id": "2036000038"
+    },
+    {
+      "clip_id": "SNGS-036",
+      "file_name": "000113.jpg",
+      "image_id": "2036000113"
+    },
+    {
+      "clip_id": "SNGS-036",
+      "file_name": "000188.jpg",
+      "image_id": "2036000188"
+    },
+    {
+      "clip_id": "SNGS-036",
+      "file_name": "000263.jpg",
+      "image_id": "2036000263"
+    },
+    {
+      "clip_id": "SNGS-036",
+      "file_name": "000338.jpg",
+      "image_id": "2036000338"
+    },
+    {
+      "clip_id": "SNGS-036",
+      "file_name": "000413.jpg",
+      "image_id": "2036000413"
+    },
+    {
+      "clip_id": "SNGS-036",
+      "file_name": "000488.jpg",
+      "image_id": "2036000488"
+    },
+    {
+      "clip_id": "SNGS-036",
+      "file_name": "000563.jpg",
+      "image_id": "2036000563"
+    },
+    {
+      "clip_id": "SNGS-036",
+      "file_name": "000638.jpg",
+      "image_id": "2036000638"
+    },
+    {
+      "clip_id": "SNGS-036",
+      "file_name": "000713.jpg",
+      "image_id": "2036000713"
+    },
+    {
+      "clip_id": "SNGS-037",
+      "file_name": "000038.jpg",
+      "image_id": "2037000038"
+    },
+    {
+      "clip_id": "SNGS-037",
+      "file_name": "000113.jpg",
+      "image_id": "2037000113"
+    },
+    {
+      "clip_id": "SNGS-037",
+      "file_name": "000188.jpg",
+      "image_id": "2037000188"
+    },
+    {
+      "clip_id": "SNGS-037",
+      "file_name": "000263.jpg",
+      "image_id": "2037000263"
+    },
+    {
+      "clip_id": "SNGS-037",
+      "file_name": "000338.jpg",
+      "image_id": "2037000338"
+    },
+    {
+      "clip_id": "SNGS-037",
+      "file_name": "000413.jpg",
+      "image_id": "2037000413"
+    },
+    {
+      "clip_id": "SNGS-037",
+      "file_name": "000488.jpg",
+      "image_id": "2037000488"
+    },
+    {
+      "clip_id": "SNGS-037",
+      "file_name": "000563.jpg",
+      "image_id": "2037000563"
+    },
+    {
+      "clip_id": "SNGS-037",
+      "file_name": "000638.jpg",
+      "image_id": "2037000638"
+    },
+    {
+      "clip_id": "SNGS-037",
+      "file_name": "000713.jpg",
+      "image_id": "2037000713"
+    },
+    {
+      "clip_id": "SNGS-038",
+      "file_name": "000038.jpg",
+      "image_id": "2038000038"
+    },
+    {
+      "clip_id": "SNGS-038",
+      "file_name": "000113.jpg",
+      "image_id": "2038000113"
+    },
+    {
+      "clip_id": "SNGS-038",
+      "file_name": "000188.jpg",
+      "image_id": "2038000188"
+    },
+    {
+      "clip_id": "SNGS-038",
+      "file_name": "000263.jpg",
+      "image_id": "2038000263"
+    },
+    {
+      "clip_id": "SNGS-038",
+      "file_name": "000338.jpg",
+      "image_id": "2038000338"
+    },
+    {
+      "clip_id": "SNGS-038",
+      "file_name": "000413.jpg",
+      "image_id": "2038000413"
+    },
+    {
+      "clip_id": "SNGS-038",
+      "file_name": "000488.jpg",
+      "image_id": "2038000488"
+    },
+    {
+      "clip_id": "SNGS-038",
+      "file_name": "000563.jpg",
+      "image_id": "2038000563"
+    },
+    {
+      "clip_id": "SNGS-038",
+      "file_name": "000638.jpg",
+      "image_id": "2038000638"
+    },
+    {
+      "clip_id": "SNGS-038",
+      "file_name": "000713.jpg",
+      "image_id": "2038000713"
+    },
+    {
+      "clip_id": "SNGS-039",
+      "file_name": "000038.jpg",
+      "image_id": "2039000038"
+    },
+    {
+      "clip_id": "SNGS-039",
+      "file_name": "000113.jpg",
+      "image_id": "2039000113"
+    },
+    {
+      "clip_id": "SNGS-039",
+      "file_name": "000188.jpg",
+      "image_id": "2039000188"
+    },
+    {
+      "clip_id": "SNGS-039",
+      "file_name": "000263.jpg",
+      "image_id": "2039000263"
+    },
+    {
+      "clip_id": "SNGS-039",
+      "file_name": "000338.jpg",
+      "image_id": "2039000338"
+    },
+    {
+      "clip_id": "SNGS-039",
+      "file_name": "000413.jpg",
+      "image_id": "2039000413"
+    },
+    {
+      "clip_id": "SNGS-039",
+      "file_name": "000488.jpg",
+      "image_id": "2039000488"
+    },
+    {
+      "clip_id": "SNGS-039",
+      "file_name": "000563.jpg",
+      "image_id": "2039000563"
+    },
+    {
+      "clip_id": "SNGS-039",
+      "file_name": "000638.jpg",
+      "image_id": "2039000638"
+    },
+    {
+      "clip_id": "SNGS-039",
+      "file_name": "000713.jpg",
+      "image_id": "2039000713"
+    },
+    {
+      "clip_id": "SNGS-040",
+      "file_name": "000038.jpg",
+      "image_id": "2040000038"
+    },
+    {
+      "clip_id": "SNGS-040",
+      "file_name": "000113.jpg",
+      "image_id": "2040000113"
+    },
+    {
+      "clip_id": "SNGS-040",
+      "file_name": "000188.jpg",
+      "image_id": "2040000188"
+    },
+    {
+      "clip_id": "SNGS-040",
+      "file_name": "000263.jpg",
+      "image_id": "2040000263"
+    },
+    {
+      "clip_id": "SNGS-040",
+      "file_name": "000338.jpg",
+      "image_id": "2040000338"
+    },
+    {
+      "clip_id": "SNGS-040",
+      "file_name": "000413.jpg",
+      "image_id": "2040000413"
+    },
+    {
+      "clip_id": "SNGS-040",
+      "file_name": "000488.jpg",
+      "image_id": "2040000488"
+    },
+    {
+      "clip_id": "SNGS-040",
+      "file_name": "000563.jpg",
+      "image_id": "2040000563"
+    },
+    {
+      "clip_id": "SNGS-040",
+      "file_name": "000638.jpg",
+      "image_id": "2040000638"
+    },
+    {
+      "clip_id": "SNGS-040",
+      "file_name": "000713.jpg",
+      "image_id": "2040000713"
+    },
+    {
+      "clip_id": "SNGS-041",
+      "file_name": "000038.jpg",
+      "image_id": "2041000038"
+    },
+    {
+      "clip_id": "SNGS-041",
+      "file_name": "000113.jpg",
+      "image_id": "2041000113"
+    },
+    {
+      "clip_id": "SNGS-041",
+      "file_name": "000188.jpg",
+      "image_id": "2041000188"
+    },
+    {
+      "clip_id": "SNGS-041",
+      "file_name": "000263.jpg",
+      "image_id": "2041000263"
+    },
+    {
+      "clip_id": "SNGS-041",
+      "file_name": "000338.jpg",
+      "image_id": "2041000338"
+    },
+    {
+      "clip_id": "SNGS-041",
+      "file_name": "000413.jpg",
+      "image_id": "2041000413"
+    },
+    {
+      "clip_id": "SNGS-041",
+      "file_name": "000488.jpg",
+      "image_id": "2041000488"
+    },
+    {
+      "clip_id": "SNGS-041",
+      "file_name": "000563.jpg",
+      "image_id": "2041000563"
+    },
+    {
+      "clip_id": "SNGS-041",
+      "file_name": "000638.jpg",
+      "image_id": "2041000638"
+    },
+    {
+      "clip_id": "SNGS-041",
+      "file_name": "000713.jpg",
+      "image_id": "2041000713"
+    },
+    {
+      "clip_id": "SNGS-042",
+      "file_name": "000038.jpg",
+      "image_id": "2042000038"
+    },
+    {
+      "clip_id": "SNGS-042",
+      "file_name": "000113.jpg",
+      "image_id": "2042000113"
+    },
+    {
+      "clip_id": "SNGS-042",
+      "file_name": "000188.jpg",
+      "image_id": "2042000188"
+    },
+    {
+      "clip_id": "SNGS-042",
+      "file_name": "000263.jpg",
+      "image_id": "2042000263"
+    },
+    {
+      "clip_id": "SNGS-042",
+      "file_name": "000338.jpg",
+      "image_id": "2042000338"
+    },
+    {
+      "clip_id": "SNGS-042",
+      "file_name": "000413.jpg",
+      "image_id": "2042000413"
+    },
+    {
+      "clip_id": "SNGS-042",
+      "file_name": "000488.jpg",
+      "image_id": "2042000488"
+    },
+    {
+      "clip_id": "SNGS-042",
+      "file_name": "000563.jpg",
+      "image_id": "2042000563"
+    },
+    {
+      "clip_id": "SNGS-042",
+      "file_name": "000638.jpg",
+      "image_id": "2042000638"
+    },
+    {
+      "clip_id": "SNGS-042",
+      "file_name": "000713.jpg",
+      "image_id": "2042000713"
+    },
+    {
+      "clip_id": "SNGS-043",
+      "file_name": "000038.jpg",
+      "image_id": "2043000038"
+    },
+    {
+      "clip_id": "SNGS-043",
+      "file_name": "000113.jpg",
+      "image_id": "2043000113"
+    },
+    {
+      "clip_id": "SNGS-043",
+      "file_name": "000188.jpg",
+      "image_id": "2043000188"
+    },
+    {
+      "clip_id": "SNGS-043",
+      "file_name": "000263.jpg",
+      "image_id": "2043000263"
+    },
+    {
+      "clip_id": "SNGS-043",
+      "file_name": "000338.jpg",
+      "image_id": "2043000338"
+    },
+    {
+      "clip_id": "SNGS-043",
+      "file_name": "000413.jpg",
+      "image_id": "2043000413"
+    },
+    {
+      "clip_id": "SNGS-043",
+      "file_name": "000488.jpg",
+      "image_id": "2043000488"
+    },
+    {
+      "clip_id": "SNGS-043",
+      "file_name": "000563.jpg",
+      "image_id": "2043000563"
+    },
+    {
+      "clip_id": "SNGS-043",
+      "file_name": "000638.jpg",
+      "image_id": "2043000638"
+    },
+    {
+      "clip_id": "SNGS-043",
+      "file_name": "000713.jpg",
+      "image_id": "2043000713"
+    },
+    {
+      "clip_id": "SNGS-044",
+      "file_name": "000038.jpg",
+      "image_id": "2044000038"
+    },
+    {
+      "clip_id": "SNGS-044",
+      "file_name": "000113.jpg",
+      "image_id": "2044000113"
+    },
+    {
+      "clip_id": "SNGS-044",
+      "file_name": "000188.jpg",
+      "image_id": "2044000188"
+    },
+    {
+      "clip_id": "SNGS-044",
+      "file_name": "000263.jpg",
+      "image_id": "2044000263"
+    },
+    {
+      "clip_id": "SNGS-044",
+      "file_name": "000338.jpg",
+      "image_id": "2044000338"
+    },
+    {
+      "clip_id": "SNGS-044",
+      "file_name": "000413.jpg",
+      "image_id": "2044000413"
+    },
+    {
+      "clip_id": "SNGS-044",
+      "file_name": "000488.jpg",
+      "image_id": "2044000488"
+    },
+    {
+      "clip_id": "SNGS-044",
+      "file_name": "000563.jpg",
+      "image_id": "2044000563"
+    },
+    {
+      "clip_id": "SNGS-044",
+      "file_name": "000638.jpg",
+      "image_id": "2044000638"
+    },
+    {
+      "clip_id": "SNGS-044",
+      "file_name": "000713.jpg",
+      "image_id": "2044000713"
+    },
+    {
+      "clip_id": "SNGS-045",
+      "file_name": "000038.jpg",
+      "image_id": "2045000038"
+    },
+    {
+      "clip_id": "SNGS-045",
+      "file_name": "000113.jpg",
+      "image_id": "2045000113"
+    },
+    {
+      "clip_id": "SNGS-045",
+      "file_name": "000188.jpg",
+      "image_id": "2045000188"
+    },
+    {
+      "clip_id": "SNGS-045",
+      "file_name": "000263.jpg",
+      "image_id": "2045000263"
+    },
+    {
+      "clip_id": "SNGS-045",
+      "file_name": "000338.jpg",
+      "image_id": "2045000338"
+    },
+    {
+      "clip_id": "SNGS-045",
+      "file_name": "000413.jpg",
+      "image_id": "2045000413"
+    },
+    {
+      "clip_id": "SNGS-045",
+      "file_name": "000488.jpg",
+      "image_id": "2045000488"
+    },
+    {
+      "clip_id": "SNGS-045",
+      "file_name": "000563.jpg",
+      "image_id": "2045000563"
+    },
+    {
+      "clip_id": "SNGS-045",
+      "file_name": "000638.jpg",
+      "image_id": "2045000638"
+    },
+    {
+      "clip_id": "SNGS-045",
+      "file_name": "000713.jpg",
+      "image_id": "2045000713"
+    },
+    {
+      "clip_id": "SNGS-046",
+      "file_name": "000038.jpg",
+      "image_id": "2046000038"
+    },
+    {
+      "clip_id": "SNGS-046",
+      "file_name": "000113.jpg",
+      "image_id": "2046000113"
+    },
+    {
+      "clip_id": "SNGS-046",
+      "file_name": "000188.jpg",
+      "image_id": "2046000188"
+    },
+    {
+      "clip_id": "SNGS-046",
+      "file_name": "000263.jpg",
+      "image_id": "2046000263"
+    },
+    {
+      "clip_id": "SNGS-046",
+      "file_name": "000338.jpg",
+      "image_id": "2046000338"
+    },
+    {
+      "clip_id": "SNGS-046",
+      "file_name": "000413.jpg",
+      "image_id": "2046000413"
+    },
+    {
+      "clip_id": "SNGS-046",
+      "file_name": "000488.jpg",
+      "image_id": "2046000488"
+    },
+    {
+      "clip_id": "SNGS-046",
+      "file_name": "000563.jpg",
+      "image_id": "2046000563"
+    },
+    {
+      "clip_id": "SNGS-046",
+      "file_name": "000638.jpg",
+      "image_id": "2046000638"
+    },
+    {
+      "clip_id": "SNGS-046",
+      "file_name": "000713.jpg",
+      "image_id": "2046000713"
+    },
+    {
+      "clip_id": "SNGS-047",
+      "file_name": "000038.jpg",
+      "image_id": "2047000038"
+    },
+    {
+      "clip_id": "SNGS-047",
+      "file_name": "000113.jpg",
+      "image_id": "2047000113"
+    },
+    {
+      "clip_id": "SNGS-047",
+      "file_name": "000188.jpg",
+      "image_id": "2047000188"
+    },
+    {
+      "clip_id": "SNGS-047",
+      "file_name": "000263.jpg",
+      "image_id": "2047000263"
+    },
+    {
+      "clip_id": "SNGS-047",
+      "file_name": "000338.jpg",
+      "image_id": "2047000338"
+    },
+    {
+      "clip_id": "SNGS-047",
+      "file_name": "000413.jpg",
+      "image_id": "2047000413"
+    },
+    {
+      "clip_id": "SNGS-047",
+      "file_name": "000488.jpg",
+      "image_id": "2047000488"
+    },
+    {
+      "clip_id": "SNGS-047",
+      "file_name": "000563.jpg",
+      "image_id": "2047000563"
+    },
+    {
+      "clip_id": "SNGS-047",
+      "file_name": "000638.jpg",
+      "image_id": "2047000638"
+    },
+    {
+      "clip_id": "SNGS-047",
+      "file_name": "000713.jpg",
+      "image_id": "2047000713"
+    },
+    {
+      "clip_id": "SNGS-048",
+      "file_name": "000038.jpg",
+      "image_id": "2048000038"
+    },
+    {
+      "clip_id": "SNGS-048",
+      "file_name": "000113.jpg",
+      "image_id": "2048000113"
+    },
+    {
+      "clip_id": "SNGS-048",
+      "file_name": "000188.jpg",
+      "image_id": "2048000188"
+    },
+    {
+      "clip_id": "SNGS-048",
+      "file_name": "000263.jpg",
+      "image_id": "2048000263"
+    },
+    {
+      "clip_id": "SNGS-048",
+      "file_name": "000338.jpg",
+      "image_id": "2048000338"
+    },
+    {
+      "clip_id": "SNGS-048",
+      "file_name": "000413.jpg",
+      "image_id": "2048000413"
+    },
+    {
+      "clip_id": "SNGS-048",
+      "file_name": "000488.jpg",
+      "image_id": "2048000488"
+    },
+    {
+      "clip_id": "SNGS-048",
+      "file_name": "000563.jpg",
+      "image_id": "2048000563"
+    },
+    {
+      "clip_id": "SNGS-048",
+      "file_name": "000638.jpg",
+      "image_id": "2048000638"
+    },
+    {
+      "clip_id": "SNGS-048",
+      "file_name": "000713.jpg",
+      "image_id": "2048000713"
+    },
+    {
+      "clip_id": "SNGS-049",
+      "file_name": "000038.jpg",
+      "image_id": "2049000038"
+    },
+    {
+      "clip_id": "SNGS-049",
+      "file_name": "000113.jpg",
+      "image_id": "2049000113"
+    },
+    {
+      "clip_id": "SNGS-049",
+      "file_name": "000188.jpg",
+      "image_id": "2049000188"
+    },
+    {
+      "clip_id": "SNGS-049",
+      "file_name": "000263.jpg",
+      "image_id": "2049000263"
+    },
+    {
+      "clip_id": "SNGS-049",
+      "file_name": "000338.jpg",
+      "image_id": "2049000338"
+    },
+    {
+      "clip_id": "SNGS-049",
+      "file_name": "000413.jpg",
+      "image_id": "2049000413"
+    },
+    {
+      "clip_id": "SNGS-049",
+      "file_name": "000488.jpg",
+      "image_id": "2049000488"
+    },
+    {
+      "clip_id": "SNGS-049",
+      "file_name": "000563.jpg",
+      "image_id": "2049000563"
+    },
+    {
+      "clip_id": "SNGS-049",
+      "file_name": "000638.jpg",
+      "image_id": "2049000638"
+    },
+    {
+      "clip_id": "SNGS-049",
+      "file_name": "000713.jpg",
+      "image_id": "2049000713"
+    },
+    {
+      "clip_id": "SNGS-050",
+      "file_name": "000038.jpg",
+      "image_id": "2050000038"
+    },
+    {
+      "clip_id": "SNGS-050",
+      "file_name": "000113.jpg",
+      "image_id": "2050000113"
+    },
+    {
+      "clip_id": "SNGS-050",
+      "file_name": "000188.jpg",
+      "image_id": "2050000188"
+    },
+    {
+      "clip_id": "SNGS-050",
+      "file_name": "000263.jpg",
+      "image_id": "2050000263"
+    },
+    {
+      "clip_id": "SNGS-050",
+      "file_name": "000338.jpg",
+      "image_id": "2050000338"
+    },
+    {
+      "clip_id": "SNGS-050",
+      "file_name": "000413.jpg",
+      "image_id": "2050000413"
+    },
+    {
+      "clip_id": "SNGS-050",
+      "file_name": "000488.jpg",
+      "image_id": "2050000488"
+    },
+    {
+      "clip_id": "SNGS-050",
+      "file_name": "000563.jpg",
+      "image_id": "2050000563"
+    },
+    {
+      "clip_id": "SNGS-050",
+      "file_name": "000638.jpg",
+      "image_id": "2050000638"
+    },
+    {
+      "clip_id": "SNGS-050",
+      "file_name": "000713.jpg",
+      "image_id": "2050000713"
+    },
+    {
+      "clip_id": "SNGS-051",
+      "file_name": "000038.jpg",
+      "image_id": "2051000038"
+    },
+    {
+      "clip_id": "SNGS-051",
+      "file_name": "000113.jpg",
+      "image_id": "2051000113"
+    },
+    {
+      "clip_id": "SNGS-051",
+      "file_name": "000188.jpg",
+      "image_id": "2051000188"
+    },
+    {
+      "clip_id": "SNGS-051",
+      "file_name": "000263.jpg",
+      "image_id": "2051000263"
+    },
+    {
+      "clip_id": "SNGS-051",
+      "file_name": "000338.jpg",
+      "image_id": "2051000338"
+    },
+    {
+      "clip_id": "SNGS-051",
+      "file_name": "000413.jpg",
+      "image_id": "2051000413"
+    },
+    {
+      "clip_id": "SNGS-051",
+      "file_name": "000488.jpg",
+      "image_id": "2051000488"
+    },
+    {
+      "clip_id": "SNGS-051",
+      "file_name": "000563.jpg",
+      "image_id": "2051000563"
+    },
+    {
+      "clip_id": "SNGS-051",
+      "file_name": "000638.jpg",
+      "image_id": "2051000638"
+    },
+    {
+      "clip_id": "SNGS-051",
+      "file_name": "000713.jpg",
+      "image_id": "2051000713"
+    },
+    {
+      "clip_id": "SNGS-052",
+      "file_name": "000038.jpg",
+      "image_id": "2052000038"
+    },
+    {
+      "clip_id": "SNGS-052",
+      "file_name": "000113.jpg",
+      "image_id": "2052000113"
+    },
+    {
+      "clip_id": "SNGS-052",
+      "file_name": "000188.jpg",
+      "image_id": "2052000188"
+    },
+    {
+      "clip_id": "SNGS-052",
+      "file_name": "000263.jpg",
+      "image_id": "2052000263"
+    },
+    {
+      "clip_id": "SNGS-052",
+      "file_name": "000338.jpg",
+      "image_id": "2052000338"
+    },
+    {
+      "clip_id": "SNGS-052",
+      "file_name": "000413.jpg",
+      "image_id": "2052000413"
+    },
+    {
+      "clip_id": "SNGS-052",
+      "file_name": "000488.jpg",
+      "image_id": "2052000488"
+    },
+    {
+      "clip_id": "SNGS-052",
+      "file_name": "000563.jpg",
+      "image_id": "2052000563"
+    },
+    {
+      "clip_id": "SNGS-052",
+      "file_name": "000638.jpg",
+      "image_id": "2052000638"
+    },
+    {
+      "clip_id": "SNGS-052",
+      "file_name": "000713.jpg",
+      "image_id": "2052000713"
+    },
+    {
+      "clip_id": "SNGS-053",
+      "file_name": "000038.jpg",
+      "image_id": "2053000038"
+    },
+    {
+      "clip_id": "SNGS-053",
+      "file_name": "000113.jpg",
+      "image_id": "2053000113"
+    },
+    {
+      "clip_id": "SNGS-053",
+      "file_name": "000188.jpg",
+      "image_id": "2053000188"
+    },
+    {
+      "clip_id": "SNGS-053",
+      "file_name": "000263.jpg",
+      "image_id": "2053000263"
+    },
+    {
+      "clip_id": "SNGS-053",
+      "file_name": "000338.jpg",
+      "image_id": "2053000338"
+    },
+    {
+      "clip_id": "SNGS-053",
+      "file_name": "000413.jpg",
+      "image_id": "2053000413"
+    },
+    {
+      "clip_id": "SNGS-053",
+      "file_name": "000488.jpg",
+      "image_id": "2053000488"
+    },
+    {
+      "clip_id": "SNGS-053",
+      "file_name": "000563.jpg",
+      "image_id": "2053000563"
+    },
+    {
+      "clip_id": "SNGS-053",
+      "file_name": "000638.jpg",
+      "image_id": "2053000638"
+    },
+    {
+      "clip_id": "SNGS-053",
+      "file_name": "000713.jpg",
+      "image_id": "2053000713"
+    },
+    {
+      "clip_id": "SNGS-054",
+      "file_name": "000038.jpg",
+      "image_id": "2054000038"
+    },
+    {
+      "clip_id": "SNGS-054",
+      "file_name": "000113.jpg",
+      "image_id": "2054000113"
+    },
+    {
+      "clip_id": "SNGS-054",
+      "file_name": "000188.jpg",
+      "image_id": "2054000188"
+    },
+    {
+      "clip_id": "SNGS-054",
+      "file_name": "000263.jpg",
+      "image_id": "2054000263"
+    },
+    {
+      "clip_id": "SNGS-054",
+      "file_name": "000338.jpg",
+      "image_id": "2054000338"
+    },
+    {
+      "clip_id": "SNGS-054",
+      "file_name": "000413.jpg",
+      "image_id": "2054000413"
+    },
+    {
+      "clip_id": "SNGS-054",
+      "file_name": "000488.jpg",
+      "image_id": "2054000488"
+    },
+    {
+      "clip_id": "SNGS-054",
+      "file_name": "000563.jpg",
+      "image_id": "2054000563"
+    },
+    {
+      "clip_id": "SNGS-054",
+      "file_name": "000638.jpg",
+      "image_id": "2054000638"
+    },
+    {
+      "clip_id": "SNGS-054",
+      "file_name": "000713.jpg",
+      "image_id": "2054000713"
+    },
+    {
+      "clip_id": "SNGS-055",
+      "file_name": "000038.jpg",
+      "image_id": "2055000038"
+    },
+    {
+      "clip_id": "SNGS-055",
+      "file_name": "000113.jpg",
+      "image_id": "2055000113"
+    },
+    {
+      "clip_id": "SNGS-055",
+      "file_name": "000188.jpg",
+      "image_id": "2055000188"
+    },
+    {
+      "clip_id": "SNGS-055",
+      "file_name": "000263.jpg",
+      "image_id": "2055000263"
+    },
+    {
+      "clip_id": "SNGS-055",
+      "file_name": "000338.jpg",
+      "image_id": "2055000338"
+    },
+    {
+      "clip_id": "SNGS-055",
+      "file_name": "000413.jpg",
+      "image_id": "2055000413"
+    },
+    {
+      "clip_id": "SNGS-055",
+      "file_name": "000488.jpg",
+      "image_id": "2055000488"
+    },
+    {
+      "clip_id": "SNGS-055",
+      "file_name": "000563.jpg",
+      "image_id": "2055000563"
+    },
+    {
+      "clip_id": "SNGS-055",
+      "file_name": "000638.jpg",
+      "image_id": "2055000638"
+    },
+    {
+      "clip_id": "SNGS-055",
+      "file_name": "000713.jpg",
+      "image_id": "2055000713"
+    },
+    {
+      "clip_id": "SNGS-056",
+      "file_name": "000038.jpg",
+      "image_id": "2056000038"
+    },
+    {
+      "clip_id": "SNGS-056",
+      "file_name": "000113.jpg",
+      "image_id": "2056000113"
+    },
+    {
+      "clip_id": "SNGS-056",
+      "file_name": "000188.jpg",
+      "image_id": "2056000188"
+    },
+    {
+      "clip_id": "SNGS-056",
+      "file_name": "000263.jpg",
+      "image_id": "2056000263"
+    },
+    {
+      "clip_id": "SNGS-056",
+      "file_name": "000338.jpg",
+      "image_id": "2056000338"
+    },
+    {
+      "clip_id": "SNGS-056",
+      "file_name": "000413.jpg",
+      "image_id": "2056000413"
+    },
+    {
+      "clip_id": "SNGS-056",
+      "file_name": "000488.jpg",
+      "image_id": "2056000488"
+    },
+    {
+      "clip_id": "SNGS-056",
+      "file_name": "000563.jpg",
+      "image_id": "2056000563"
+    },
+    {
+      "clip_id": "SNGS-056",
+      "file_name": "000638.jpg",
+      "image_id": "2056000638"
+    },
+    {
+      "clip_id": "SNGS-056",
+      "file_name": "000713.jpg",
+      "image_id": "2056000713"
+    },
+    {
+      "clip_id": "SNGS-057",
+      "file_name": "000038.jpg",
+      "image_id": "2057000038"
+    },
+    {
+      "clip_id": "SNGS-057",
+      "file_name": "000113.jpg",
+      "image_id": "2057000113"
+    },
+    {
+      "clip_id": "SNGS-057",
+      "file_name": "000188.jpg",
+      "image_id": "2057000188"
+    },
+    {
+      "clip_id": "SNGS-057",
+      "file_name": "000263.jpg",
+      "image_id": "2057000263"
+    },
+    {
+      "clip_id": "SNGS-057",
+      "file_name": "000338.jpg",
+      "image_id": "2057000338"
+    },
+    {
+      "clip_id": "SNGS-057",
+      "file_name": "000413.jpg",
+      "image_id": "2057000413"
+    },
+    {
+      "clip_id": "SNGS-057",
+      "file_name": "000488.jpg",
+      "image_id": "2057000488"
+    },
+    {
+      "clip_id": "SNGS-057",
+      "file_name": "000563.jpg",
+      "image_id": "2057000563"
+    },
+    {
+      "clip_id": "SNGS-057",
+      "file_name": "000638.jpg",
+      "image_id": "2057000638"
+    },
+    {
+      "clip_id": "SNGS-057",
+      "file_name": "000713.jpg",
+      "image_id": "2057000713"
+    },
+    {
+      "clip_id": "SNGS-058",
+      "file_name": "000038.jpg",
+      "image_id": "2058000038"
+    },
+    {
+      "clip_id": "SNGS-058",
+      "file_name": "000113.jpg",
+      "image_id": "2058000113"
+    },
+    {
+      "clip_id": "SNGS-058",
+      "file_name": "000188.jpg",
+      "image_id": "2058000188"
+    },
+    {
+      "clip_id": "SNGS-058",
+      "file_name": "000263.jpg",
+      "image_id": "2058000263"
+    },
+    {
+      "clip_id": "SNGS-058",
+      "file_name": "000338.jpg",
+      "image_id": "2058000338"
+    },
+    {
+      "clip_id": "SNGS-058",
+      "file_name": "000413.jpg",
+      "image_id": "2058000413"
+    },
+    {
+      "clip_id": "SNGS-058",
+      "file_name": "000488.jpg",
+      "image_id": "2058000488"
+    },
+    {
+      "clip_id": "SNGS-058",
+      "file_name": "000563.jpg",
+      "image_id": "2058000563"
+    },
+    {
+      "clip_id": "SNGS-058",
+      "file_name": "000638.jpg",
+      "image_id": "2058000638"
+    },
+    {
+      "clip_id": "SNGS-058",
+      "file_name": "000713.jpg",
+      "image_id": "2058000713"
+    },
+    {
+      "clip_id": "SNGS-059",
+      "file_name": "000038.jpg",
+      "image_id": "2059000038"
+    },
+    {
+      "clip_id": "SNGS-059",
+      "file_name": "000113.jpg",
+      "image_id": "2059000113"
+    },
+    {
+      "clip_id": "SNGS-059",
+      "file_name": "000188.jpg",
+      "image_id": "2059000188"
+    },
+    {
+      "clip_id": "SNGS-059",
+      "file_name": "000263.jpg",
+      "image_id": "2059000263"
+    },
+    {
+      "clip_id": "SNGS-059",
+      "file_name": "000338.jpg",
+      "image_id": "2059000338"
+    },
+    {
+      "clip_id": "SNGS-059",
+      "file_name": "000413.jpg",
+      "image_id": "2059000413"
+    },
+    {
+      "clip_id": "SNGS-059",
+      "file_name": "000488.jpg",
+      "image_id": "2059000488"
+    },
+    {
+      "clip_id": "SNGS-059",
+      "file_name": "000563.jpg",
+      "image_id": "2059000563"
+    },
+    {
+      "clip_id": "SNGS-059",
+      "file_name": "000638.jpg",
+      "image_id": "2059000638"
+    },
+    {
+      "clip_id": "SNGS-059",
+      "file_name": "000713.jpg",
+      "image_id": "2059000713"
+    },
+    {
+      "clip_id": "SNGS-078",
+      "file_name": "000038.jpg",
+      "image_id": "2078000038"
+    },
+    {
+      "clip_id": "SNGS-078",
+      "file_name": "000113.jpg",
+      "image_id": "2078000113"
+    },
+    {
+      "clip_id": "SNGS-078",
+      "file_name": "000188.jpg",
+      "image_id": "2078000188"
+    },
+    {
+      "clip_id": "SNGS-078",
+      "file_name": "000263.jpg",
+      "image_id": "2078000263"
+    },
+    {
+      "clip_id": "SNGS-078",
+      "file_name": "000338.jpg",
+      "image_id": "2078000338"
+    },
+    {
+      "clip_id": "SNGS-078",
+      "file_name": "000413.jpg",
+      "image_id": "2078000413"
+    },
+    {
+      "clip_id": "SNGS-078",
+      "file_name": "000488.jpg",
+      "image_id": "2078000488"
+    },
+    {
+      "clip_id": "SNGS-078",
+      "file_name": "000563.jpg",
+      "image_id": "2078000563"
+    },
+    {
+      "clip_id": "SNGS-078",
+      "file_name": "000638.jpg",
+      "image_id": "2078000638"
+    },
+    {
+      "clip_id": "SNGS-078",
+      "file_name": "000713.jpg",
+      "image_id": "2078000713"
+    },
+    {
+      "clip_id": "SNGS-079",
+      "file_name": "000038.jpg",
+      "image_id": "2079000038"
+    },
+    {
+      "clip_id": "SNGS-079",
+      "file_name": "000113.jpg",
+      "image_id": "2079000113"
+    },
+    {
+      "clip_id": "SNGS-079",
+      "file_name": "000188.jpg",
+      "image_id": "2079000188"
+    },
+    {
+      "clip_id": "SNGS-079",
+      "file_name": "000263.jpg",
+      "image_id": "2079000263"
+    },
+    {
+      "clip_id": "SNGS-079",
+      "file_name": "000338.jpg",
+      "image_id": "2079000338"
+    },
+    {
+      "clip_id": "SNGS-079",
+      "file_name": "000413.jpg",
+      "image_id": "2079000413"
+    },
+    {
+      "clip_id": "SNGS-079",
+      "file_name": "000488.jpg",
+      "image_id": "2079000488"
+    },
+    {
+      "clip_id": "SNGS-079",
+      "file_name": "000563.jpg",
+      "image_id": "2079000563"
+    },
+    {
+      "clip_id": "SNGS-079",
+      "file_name": "000638.jpg",
+      "image_id": "2079000638"
+    },
+    {
+      "clip_id": "SNGS-079",
+      "file_name": "000713.jpg",
+      "image_id": "2079000713"
+    },
+    {
+      "clip_id": "SNGS-080",
+      "file_name": "000038.jpg",
+      "image_id": "2080000038"
+    },
+    {
+      "clip_id": "SNGS-080",
+      "file_name": "000113.jpg",
+      "image_id": "2080000113"
+    },
+    {
+      "clip_id": "SNGS-080",
+      "file_name": "000188.jpg",
+      "image_id": "2080000188"
+    },
+    {
+      "clip_id": "SNGS-080",
+      "file_name": "000263.jpg",
+      "image_id": "2080000263"
+    },
+    {
+      "clip_id": "SNGS-080",
+      "file_name": "000338.jpg",
+      "image_id": "2080000338"
+    },
+    {
+      "clip_id": "SNGS-080",
+      "file_name": "000413.jpg",
+      "image_id": "2080000413"
+    },
+    {
+      "clip_id": "SNGS-080",
+      "file_name": "000488.jpg",
+      "image_id": "2080000488"
+    },
+    {
+      "clip_id": "SNGS-080",
+      "file_name": "000563.jpg",
+      "image_id": "2080000563"
+    },
+    {
+      "clip_id": "SNGS-080",
+      "file_name": "000638.jpg",
+      "image_id": "2080000638"
+    },
+    {
+      "clip_id": "SNGS-080",
+      "file_name": "000713.jpg",
+      "image_id": "2080000713"
+    },
+    {
+      "clip_id": "SNGS-081",
+      "file_name": "000038.jpg",
+      "image_id": "2081000038"
+    },
+    {
+      "clip_id": "SNGS-081",
+      "file_name": "000113.jpg",
+      "image_id": "2081000113"
+    },
+    {
+      "clip_id": "SNGS-081",
+      "file_name": "000188.jpg",
+      "image_id": "2081000188"
+    },
+    {
+      "clip_id": "SNGS-081",
+      "file_name": "000263.jpg",
+      "image_id": "2081000263"
+    },
+    {
+      "clip_id": "SNGS-081",
+      "file_name": "000338.jpg",
+      "image_id": "2081000338"
+    },
+    {
+      "clip_id": "SNGS-081",
+      "file_name": "000413.jpg",
+      "image_id": "2081000413"
+    },
+    {
+      "clip_id": "SNGS-081",
+      "file_name": "000488.jpg",
+      "image_id": "2081000488"
+    },
+    {
+      "clip_id": "SNGS-081",
+      "file_name": "000563.jpg",
+      "image_id": "2081000563"
+    },
+    {
+      "clip_id": "SNGS-081",
+      "file_name": "000638.jpg",
+      "image_id": "2081000638"
+    },
+    {
+      "clip_id": "SNGS-081",
+      "file_name": "000713.jpg",
+      "image_id": "2081000713"
+    },
+    {
+      "clip_id": "SNGS-082",
+      "file_name": "000038.jpg",
+      "image_id": "2082000038"
+    },
+    {
+      "clip_id": "SNGS-082",
+      "file_name": "000113.jpg",
+      "image_id": "2082000113"
+    },
+    {
+      "clip_id": "SNGS-082",
+      "file_name": "000188.jpg",
+      "image_id": "2082000188"
+    },
+    {
+      "clip_id": "SNGS-082",
+      "file_name": "000263.jpg",
+      "image_id": "2082000263"
+    },
+    {
+      "clip_id": "SNGS-082",
+      "file_name": "000338.jpg",
+      "image_id": "2082000338"
+    },
+    {
+      "clip_id": "SNGS-082",
+      "file_name": "000413.jpg",
+      "image_id": "2082000413"
+    },
+    {
+      "clip_id": "SNGS-082",
+      "file_name": "000488.jpg",
+      "image_id": "2082000488"
+    },
+    {
+      "clip_id": "SNGS-082",
+      "file_name": "000563.jpg",
+      "image_id": "2082000563"
+    },
+    {
+      "clip_id": "SNGS-082",
+      "file_name": "000638.jpg",
+      "image_id": "2082000638"
+    },
+    {
+      "clip_id": "SNGS-082",
+      "file_name": "000713.jpg",
+      "image_id": "2082000713"
+    },
+    {
+      "clip_id": "SNGS-083",
+      "file_name": "000038.jpg",
+      "image_id": "2083000038"
+    },
+    {
+      "clip_id": "SNGS-083",
+      "file_name": "000113.jpg",
+      "image_id": "2083000113"
+    },
+    {
+      "clip_id": "SNGS-083",
+      "file_name": "000188.jpg",
+      "image_id": "2083000188"
+    },
+    {
+      "clip_id": "SNGS-083",
+      "file_name": "000263.jpg",
+      "image_id": "2083000263"
+    },
+    {
+      "clip_id": "SNGS-083",
+      "file_name": "000338.jpg",
+      "image_id": "2083000338"
+    },
+    {
+      "clip_id": "SNGS-083",
+      "file_name": "000413.jpg",
+      "image_id": "2083000413"
+    },
+    {
+      "clip_id": "SNGS-083",
+      "file_name": "000488.jpg",
+      "image_id": "2083000488"
+    },
+    {
+      "clip_id": "SNGS-083",
+      "file_name": "000563.jpg",
+      "image_id": "2083000563"
+    },
+    {
+      "clip_id": "SNGS-083",
+      "file_name": "000638.jpg",
+      "image_id": "2083000638"
+    },
+    {
+      "clip_id": "SNGS-083",
+      "file_name": "000713.jpg",
+      "image_id": "2083000713"
+    },
+    {
+      "clip_id": "SNGS-084",
+      "file_name": "000038.jpg",
+      "image_id": "2084000038"
+    },
+    {
+      "clip_id": "SNGS-084",
+      "file_name": "000113.jpg",
+      "image_id": "2084000113"
+    },
+    {
+      "clip_id": "SNGS-084",
+      "file_name": "000188.jpg",
+      "image_id": "2084000188"
+    },
+    {
+      "clip_id": "SNGS-084",
+      "file_name": "000263.jpg",
+      "image_id": "2084000263"
+    },
+    {
+      "clip_id": "SNGS-084",
+      "file_name": "000338.jpg",
+      "image_id": "2084000338"
+    },
+    {
+      "clip_id": "SNGS-084",
+      "file_name": "000413.jpg",
+      "image_id": "2084000413"
+    },
+    {
+      "clip_id": "SNGS-084",
+      "file_name": "000488.jpg",
+      "image_id": "2084000488"
+    },
+    {
+      "clip_id": "SNGS-084",
+      "file_name": "000563.jpg",
+      "image_id": "2084000563"
+    },
+    {
+      "clip_id": "SNGS-084",
+      "file_name": "000638.jpg",
+      "image_id": "2084000638"
+    },
+    {
+      "clip_id": "SNGS-084",
+      "file_name": "000713.jpg",
+      "image_id": "2084000713"
+    },
+    {
+      "clip_id": "SNGS-085",
+      "file_name": "000038.jpg",
+      "image_id": "2085000038"
+    },
+    {
+      "clip_id": "SNGS-085",
+      "file_name": "000113.jpg",
+      "image_id": "2085000113"
+    },
+    {
+      "clip_id": "SNGS-085",
+      "file_name": "000188.jpg",
+      "image_id": "2085000188"
+    },
+    {
+      "clip_id": "SNGS-085",
+      "file_name": "000263.jpg",
+      "image_id": "2085000263"
+    },
+    {
+      "clip_id": "SNGS-085",
+      "file_name": "000338.jpg",
+      "image_id": "2085000338"
+    },
+    {
+      "clip_id": "SNGS-085",
+      "file_name": "000413.jpg",
+      "image_id": "2085000413"
+    },
+    {
+      "clip_id": "SNGS-085",
+      "file_name": "000488.jpg",
+      "image_id": "2085000488"
+    },
+    {
+      "clip_id": "SNGS-085",
+      "file_name": "000563.jpg",
+      "image_id": "2085000563"
+    },
+    {
+      "clip_id": "SNGS-085",
+      "file_name": "000638.jpg",
+      "image_id": "2085000638"
+    },
+    {
+      "clip_id": "SNGS-085",
+      "file_name": "000713.jpg",
+      "image_id": "2085000713"
+    },
+    {
+      "clip_id": "SNGS-086",
+      "file_name": "000038.jpg",
+      "image_id": "2086000038"
+    },
+    {
+      "clip_id": "SNGS-086",
+      "file_name": "000113.jpg",
+      "image_id": "2086000113"
+    },
+    {
+      "clip_id": "SNGS-086",
+      "file_name": "000188.jpg",
+      "image_id": "2086000188"
+    },
+    {
+      "clip_id": "SNGS-086",
+      "file_name": "000263.jpg",
+      "image_id": "2086000263"
+    },
+    {
+      "clip_id": "SNGS-086",
+      "file_name": "000338.jpg",
+      "image_id": "2086000338"
+    },
+    {
+      "clip_id": "SNGS-086",
+      "file_name": "000413.jpg",
+      "image_id": "2086000413"
+    },
+    {
+      "clip_id": "SNGS-086",
+      "file_name": "000488.jpg",
+      "image_id": "2086000488"
+    },
+    {
+      "clip_id": "SNGS-086",
+      "file_name": "000563.jpg",
+      "image_id": "2086000563"
+    },
+    {
+      "clip_id": "SNGS-086",
+      "file_name": "000638.jpg",
+      "image_id": "2086000638"
+    },
+    {
+      "clip_id": "SNGS-086",
+      "file_name": "000713.jpg",
+      "image_id": "2086000713"
+    },
+    {
+      "clip_id": "SNGS-087",
+      "file_name": "000038.jpg",
+      "image_id": "2087000038"
+    },
+    {
+      "clip_id": "SNGS-087",
+      "file_name": "000113.jpg",
+      "image_id": "2087000113"
+    },
+    {
+      "clip_id": "SNGS-087",
+      "file_name": "000188.jpg",
+      "image_id": "2087000188"
+    },
+    {
+      "clip_id": "SNGS-087",
+      "file_name": "000263.jpg",
+      "image_id": "2087000263"
+    },
+    {
+      "clip_id": "SNGS-087",
+      "file_name": "000338.jpg",
+      "image_id": "2087000338"
+    },
+    {
+      "clip_id": "SNGS-087",
+      "file_name": "000413.jpg",
+      "image_id": "2087000413"
+    },
+    {
+      "clip_id": "SNGS-087",
+      "file_name": "000488.jpg",
+      "image_id": "2087000488"
+    },
+    {
+      "clip_id": "SNGS-087",
+      "file_name": "000563.jpg",
+      "image_id": "2087000563"
+    },
+    {
+      "clip_id": "SNGS-087",
+      "file_name": "000638.jpg",
+      "image_id": "2087000638"
+    },
+    {
+      "clip_id": "SNGS-087",
+      "file_name": "000713.jpg",
+      "image_id": "2087000713"
+    },
+    {
+      "clip_id": "SNGS-088",
+      "file_name": "000038.jpg",
+      "image_id": "2088000038"
+    },
+    {
+      "clip_id": "SNGS-088",
+      "file_name": "000113.jpg",
+      "image_id": "2088000113"
+    },
+    {
+      "clip_id": "SNGS-088",
+      "file_name": "000188.jpg",
+      "image_id": "2088000188"
+    },
+    {
+      "clip_id": "SNGS-088",
+      "file_name": "000263.jpg",
+      "image_id": "2088000263"
+    },
+    {
+      "clip_id": "SNGS-088",
+      "file_name": "000338.jpg",
+      "image_id": "2088000338"
+    },
+    {
+      "clip_id": "SNGS-088",
+      "file_name": "000413.jpg",
+      "image_id": "2088000413"
+    },
+    {
+      "clip_id": "SNGS-088",
+      "file_name": "000488.jpg",
+      "image_id": "2088000488"
+    },
+    {
+      "clip_id": "SNGS-088",
+      "file_name": "000563.jpg",
+      "image_id": "2088000563"
+    },
+    {
+      "clip_id": "SNGS-088",
+      "file_name": "000638.jpg",
+      "image_id": "2088000638"
+    },
+    {
+      "clip_id": "SNGS-088",
+      "file_name": "000713.jpg",
+      "image_id": "2088000713"
+    },
+    {
+      "clip_id": "SNGS-089",
+      "file_name": "000038.jpg",
+      "image_id": "2089000038"
+    },
+    {
+      "clip_id": "SNGS-089",
+      "file_name": "000113.jpg",
+      "image_id": "2089000113"
+    },
+    {
+      "clip_id": "SNGS-089",
+      "file_name": "000188.jpg",
+      "image_id": "2089000188"
+    },
+    {
+      "clip_id": "SNGS-089",
+      "file_name": "000263.jpg",
+      "image_id": "2089000263"
+    },
+    {
+      "clip_id": "SNGS-089",
+      "file_name": "000338.jpg",
+      "image_id": "2089000338"
+    },
+    {
+      "clip_id": "SNGS-089",
+      "file_name": "000413.jpg",
+      "image_id": "2089000413"
+    },
+    {
+      "clip_id": "SNGS-089",
+      "file_name": "000488.jpg",
+      "image_id": "2089000488"
+    },
+    {
+      "clip_id": "SNGS-089",
+      "file_name": "000563.jpg",
+      "image_id": "2089000563"
+    },
+    {
+      "clip_id": "SNGS-089",
+      "file_name": "000638.jpg",
+      "image_id": "2089000638"
+    },
+    {
+      "clip_id": "SNGS-089",
+      "file_name": "000713.jpg",
+      "image_id": "2089000713"
+    },
+    {
+      "clip_id": "SNGS-090",
+      "file_name": "000038.jpg",
+      "image_id": "2090000038"
+    },
+    {
+      "clip_id": "SNGS-090",
+      "file_name": "000113.jpg",
+      "image_id": "2090000113"
+    },
+    {
+      "clip_id": "SNGS-090",
+      "file_name": "000188.jpg",
+      "image_id": "2090000188"
+    },
+    {
+      "clip_id": "SNGS-090",
+      "file_name": "000263.jpg",
+      "image_id": "2090000263"
+    },
+    {
+      "clip_id": "SNGS-090",
+      "file_name": "000338.jpg",
+      "image_id": "2090000338"
+    },
+    {
+      "clip_id": "SNGS-090",
+      "file_name": "000413.jpg",
+      "image_id": "2090000413"
+    },
+    {
+      "clip_id": "SNGS-090",
+      "file_name": "000488.jpg",
+      "image_id": "2090000488"
+    },
+    {
+      "clip_id": "SNGS-090",
+      "file_name": "000563.jpg",
+      "image_id": "2090000563"
+    },
+    {
+      "clip_id": "SNGS-090",
+      "file_name": "000638.jpg",
+      "image_id": "2090000638"
+    },
+    {
+      "clip_id": "SNGS-090",
+      "file_name": "000713.jpg",
+      "image_id": "2090000713"
+    },
+    {
+      "clip_id": "SNGS-091",
+      "file_name": "000038.jpg",
+      "image_id": "2091000038"
+    },
+    {
+      "clip_id": "SNGS-091",
+      "file_name": "000113.jpg",
+      "image_id": "2091000113"
+    },
+    {
+      "clip_id": "SNGS-091",
+      "file_name": "000188.jpg",
+      "image_id": "2091000188"
+    },
+    {
+      "clip_id": "SNGS-091",
+      "file_name": "000263.jpg",
+      "image_id": "2091000263"
+    },
+    {
+      "clip_id": "SNGS-091",
+      "file_name": "000338.jpg",
+      "image_id": "2091000338"
+    },
+    {
+      "clip_id": "SNGS-091",
+      "file_name": "000413.jpg",
+      "image_id": "2091000413"
+    },
+    {
+      "clip_id": "SNGS-091",
+      "file_name": "000488.jpg",
+      "image_id": "2091000488"
+    },
+    {
+      "clip_id": "SNGS-091",
+      "file_name": "000563.jpg",
+      "image_id": "2091000563"
+    },
+    {
+      "clip_id": "SNGS-091",
+      "file_name": "000638.jpg",
+      "image_id": "2091000638"
+    },
+    {
+      "clip_id": "SNGS-091",
+      "file_name": "000713.jpg",
+      "image_id": "2091000713"
+    },
+    {
+      "clip_id": "SNGS-092",
+      "file_name": "000038.jpg",
+      "image_id": "2092000038"
+    },
+    {
+      "clip_id": "SNGS-092",
+      "file_name": "000113.jpg",
+      "image_id": "2092000113"
+    },
+    {
+      "clip_id": "SNGS-092",
+      "file_name": "000188.jpg",
+      "image_id": "2092000188"
+    },
+    {
+      "clip_id": "SNGS-092",
+      "file_name": "000263.jpg",
+      "image_id": "2092000263"
+    },
+    {
+      "clip_id": "SNGS-092",
+      "file_name": "000338.jpg",
+      "image_id": "2092000338"
+    },
+    {
+      "clip_id": "SNGS-092",
+      "file_name": "000413.jpg",
+      "image_id": "2092000413"
+    },
+    {
+      "clip_id": "SNGS-092",
+      "file_name": "000488.jpg",
+      "image_id": "2092000488"
+    },
+    {
+      "clip_id": "SNGS-092",
+      "file_name": "000563.jpg",
+      "image_id": "2092000563"
+    },
+    {
+      "clip_id": "SNGS-092",
+      "file_name": "000638.jpg",
+      "image_id": "2092000638"
+    },
+    {
+      "clip_id": "SNGS-092",
+      "file_name": "000713.jpg",
+      "image_id": "2092000713"
+    },
+    {
+      "clip_id": "SNGS-093",
+      "file_name": "000038.jpg",
+      "image_id": "2093000038"
+    },
+    {
+      "clip_id": "SNGS-093",
+      "file_name": "000113.jpg",
+      "image_id": "2093000113"
+    },
+    {
+      "clip_id": "SNGS-093",
+      "file_name": "000188.jpg",
+      "image_id": "2093000188"
+    },
+    {
+      "clip_id": "SNGS-093",
+      "file_name": "000263.jpg",
+      "image_id": "2093000263"
+    },
+    {
+      "clip_id": "SNGS-093",
+      "file_name": "000338.jpg",
+      "image_id": "2093000338"
+    },
+    {
+      "clip_id": "SNGS-093",
+      "file_name": "000413.jpg",
+      "image_id": "2093000413"
+    },
+    {
+      "clip_id": "SNGS-093",
+      "file_name": "000488.jpg",
+      "image_id": "2093000488"
+    },
+    {
+      "clip_id": "SNGS-093",
+      "file_name": "000563.jpg",
+      "image_id": "2093000563"
+    },
+    {
+      "clip_id": "SNGS-093",
+      "file_name": "000638.jpg",
+      "image_id": "2093000638"
+    },
+    {
+      "clip_id": "SNGS-093",
+      "file_name": "000713.jpg",
+      "image_id": "2093000713"
+    },
+    {
+      "clip_id": "SNGS-094",
+      "file_name": "000038.jpg",
+      "image_id": "2094000038"
+    },
+    {
+      "clip_id": "SNGS-094",
+      "file_name": "000113.jpg",
+      "image_id": "2094000113"
+    },
+    {
+      "clip_id": "SNGS-094",
+      "file_name": "000188.jpg",
+      "image_id": "2094000188"
+    },
+    {
+      "clip_id": "SNGS-094",
+      "file_name": "000263.jpg",
+      "image_id": "2094000263"
+    },
+    {
+      "clip_id": "SNGS-094",
+      "file_name": "000338.jpg",
+      "image_id": "2094000338"
+    },
+    {
+      "clip_id": "SNGS-094",
+      "file_name": "000413.jpg",
+      "image_id": "2094000413"
+    },
+    {
+      "clip_id": "SNGS-094",
+      "file_name": "000488.jpg",
+      "image_id": "2094000488"
+    },
+    {
+      "clip_id": "SNGS-094",
+      "file_name": "000563.jpg",
+      "image_id": "2094000563"
+    },
+    {
+      "clip_id": "SNGS-094",
+      "file_name": "000638.jpg",
+      "image_id": "2094000638"
+    },
+    {
+      "clip_id": "SNGS-094",
+      "file_name": "000713.jpg",
+      "image_id": "2094000713"
+    },
+    {
+      "clip_id": "SNGS-095",
+      "file_name": "000038.jpg",
+      "image_id": "2095000038"
+    },
+    {
+      "clip_id": "SNGS-095",
+      "file_name": "000113.jpg",
+      "image_id": "2095000113"
+    },
+    {
+      "clip_id": "SNGS-095",
+      "file_name": "000188.jpg",
+      "image_id": "2095000188"
+    },
+    {
+      "clip_id": "SNGS-095",
+      "file_name": "000263.jpg",
+      "image_id": "2095000263"
+    },
+    {
+      "clip_id": "SNGS-095",
+      "file_name": "000338.jpg",
+      "image_id": "2095000338"
+    },
+    {
+      "clip_id": "SNGS-095",
+      "file_name": "000413.jpg",
+      "image_id": "2095000413"
+    },
+    {
+      "clip_id": "SNGS-095",
+      "file_name": "000488.jpg",
+      "image_id": "2095000488"
+    },
+    {
+      "clip_id": "SNGS-095",
+      "file_name": "000563.jpg",
+      "image_id": "2095000563"
+    },
+    {
+      "clip_id": "SNGS-095",
+      "file_name": "000638.jpg",
+      "image_id": "2095000638"
+    },
+    {
+      "clip_id": "SNGS-095",
+      "file_name": "000713.jpg",
+      "image_id": "2095000713"
+    },
+    {
+      "clip_id": "SNGS-096",
+      "file_name": "000038.jpg",
+      "image_id": "2096000038"
+    },
+    {
+      "clip_id": "SNGS-096",
+      "file_name": "000113.jpg",
+      "image_id": "2096000113"
+    },
+    {
+      "clip_id": "SNGS-096",
+      "file_name": "000188.jpg",
+      "image_id": "2096000188"
+    },
+    {
+      "clip_id": "SNGS-096",
+      "file_name": "000263.jpg",
+      "image_id": "2096000263"
+    },
+    {
+      "clip_id": "SNGS-096",
+      "file_name": "000338.jpg",
+      "image_id": "2096000338"
+    },
+    {
+      "clip_id": "SNGS-096",
+      "file_name": "000413.jpg",
+      "image_id": "2096000413"
+    },
+    {
+      "clip_id": "SNGS-096",
+      "file_name": "000488.jpg",
+      "image_id": "2096000488"
+    },
+    {
+      "clip_id": "SNGS-096",
+      "file_name": "000563.jpg",
+      "image_id": "2096000563"
+    },
+    {
+      "clip_id": "SNGS-096",
+      "file_name": "000638.jpg",
+      "image_id": "2096000638"
+    },
+    {
+      "clip_id": "SNGS-096",
+      "file_name": "000713.jpg",
+      "image_id": "2096000713"
+    }
+  ],
+  "per_clip": 10,
+  "selection_rule": "Per clip, candidates are images with is_labeled and has_labeled_person true, sorted by file_name. The clip's full frame range (all images, by position) is split into per_clip equal segments. For each segment centre in order, pick the nearest unpicked candidate (ties go to the earlier frame). A clip with fewer candidates than per_clip keeps all.",
+  "source": {
+    "archive_size": 11169497921,
+    "revision": "ce84ee7d9acb2f9fe999ceed2b38e303ffa5efb9",
+    "url": "https://huggingface.co/datasets/SoccerNet/SN-GSR-2025/resolve/ce84ee7d9acb2f9fe999ceed2b38e303ffa5efb9/valid.zip"
+  }
+}
