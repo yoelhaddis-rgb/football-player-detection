@@ -50,6 +50,18 @@ Weights download into the ignored `weights/` on first use. Each run writes `outp
 | `max_det` | 300 | Ultralytics default, recorded. |
 | device | `mps` if available, else `cpu` | Override with `--device`. |
 
+## Label frames yourself
+
+For the manual comparison, 30 frames (10 clips, 3 frames each) are chosen by a fixed rule and listed in `splits/manual_frames.json`. You label them in Label Studio without seeing the official boxes, then convert the export to the same schema as `gt_official.json`.
+
+```sh
+python3 -m football_audit.labeling select    # writes splits/manual_frames.json
+python3 -m football_audit.labeling prepare   # local tasks, images and label config in data/manual
+python3 -m football_audit.labeling convert data/manual/export.json
+```
+
+Label Studio is installed separately and is not a dependency of the package. The step-by-step instructions (in Dutch) are in the [labeling guide](docs/labeling-guide.md).
+
 ## Read a label summary
 
 Each clip has a file named `SNGS-###/Labels-GameState.json`. Its layout resembles COCO, a common object-detection format. In the checked clip, `SNGS-033`, the CLI found the following structure.
