@@ -1,0 +1,38 @@
+name: Python checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Build and install the wheel with development tools
+        run: |
+          python -m pip wheel --no-deps . --wheel-dir dist
+          python -m pip install "$(ls dist/*.whl)[dev]"
+      - name: Lint and check formatting
+        run: |
+          python -m ruff check .
+          python -m ruff format --check .
+      - name: Type-check the inventory
+        run: python -m mypy
+      - name: Run offline inventory and CLI tests
+        run: python -m unittest discover -s tests -v
+      - name: Ensure protected artifacts are not tracked
+        run: python -m football_audit.artifact_guard
+      - name: Start the installed CLI away from the checkout
+        working-directory: ${{ runner.temp }}
+        run: python -m football_audit --help
