@@ -50,6 +50,29 @@ Weights download into the ignored `weights/` on first use. Each run writes `outp
 | `max_det` | 300 | Ultralytics default, recorded. |
 | device | `mps` if available, else `cpu` | Override with `--device`. |
 
+## Evaluate the detectors
+
+```sh
+python -m football_audit.evaluate --pred outputs/predictions/yolo11n.json outputs/predictions/yolo11m.json
+python -m pip install -e '.[eval]'   # pinned pycocotools + numpy, only for the cross-check
+python -m football_audit.evaluate --pred outputs/predictions/yolo11n.json outputs/predictions/yolo11m.json --crosscheck
+python -m football_audit.evaluate --gt data/manual/gt_yoel.json --pred outputs/predictions/yolo11n.json --out-dir outputs/results/yoel
+```
+
+This writes `outputs/results/metrics_<model>.json` and a combined table `outputs/results/results.md` (both ignored by git). The default ground truth is `data/eval/gt_official.json`. An explicit `--gt` may cover fewer frames (for example the 30 manual ones); only those frames are scored and all must be in the predictions. Use a separate `--out-dir` so the official results stay put.
+
+The rules, exactly:
+
+- Targets are player and goalkeeper boxes. Referees are ignore boxes: they are never false negatives.
+- IoU uses continuous pixel coordinates (no +1) and a match needs IoU >= 0.5 (AP also uses 0.55 to 0.95).
+- Per frame, predictions sorted by score descending each take the unmatched target with the highest IoU (COCO style). Unmatched predictions that overlap a referee (IoU >= threshold) or whose centre lies in a SoccerNet ignore region are ignored: neither TP nor FP. A prediction that could match a player and a referee goes to the player. The rest are FP, unmatched targets FN. Ignore regions are empty in the current data; an unknown region format stops the run.
+- Operating point conf 0.25 and the conf that maximises F1 (ties: highest conf) report TP, FP, FN, precision, recall, F1 and the number of ignored predictions.
+- AP@0.5 and AP@[0.5:0.95] use COCO 101-point interpolated precision over all frames pooled (ignored predictions removed).
+- Recall by box height at conf 0.25, IoU 0.5: small < 50 px, medium 50 ≤ h ≤ 100, large > 100.
+- Inputs must have `n_frames` equal to the manifest frames, `limit` null, and the same (clip_id, file_name) frames as the ground truth, otherwise the run fails with a message.
+
+The `--crosscheck` option (also `python -m football_audit.crosscheck`) compares AP with pycocotools on a variant without referee-ignore: referee boxes and ignore regions are not used and predictions are matched normally. Our own code computes the same variant; both numbers must agree within 0.005, otherwise the command exits with status 1. The core evaluator needs only the standard library; the pycocotools tests skip when it is absent.
+
 ## Label frames yourself
 
 For the manual comparison, 30 frames (10 clips, 3 frames each) are chosen by a fixed rule and listed in `splits/manual_frames.json`. You label them in Label Studio without seeing the official boxes, then convert the export to the same schema as `gt_official.json`.
@@ -94,7 +117,7 @@ The tests run offline. Install the development tools once in a virtual environme
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install -e '.[dev]'
+python -m pip install -e '.[dev,eval]'   # '.[dev]' alone also works; pycocotools tests skip
 python -m unittest discover -s tests -v
 python -m football_audit.artifact_guard
 python -m ruff check .
