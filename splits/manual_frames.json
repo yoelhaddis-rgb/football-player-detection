@@ -1,0 +1,155 @@
+{
+  "frames": [
+    {
+      "clip_id": "SNGS-021",
+      "file_name": "000113.jpg",
+      "image_id": "2021000113"
+    },
+    {
+      "clip_id": "SNGS-021",
+      "file_name": "000338.jpg",
+      "image_id": "2021000338"
+    },
+    {
+      "clip_id": "SNGS-021",
+      "file_name": "000563.jpg",
+      "image_id": "2021000563"
+    },
+    {
+      "clip_id": "SNGS-027",
+      "file_name": "000113.jpg",
+      "image_id": "2027000113"
+    },
+    {
+      "clip_id": "SNGS-027",
+      "file_name": "000338.jpg",
+      "image_id": "2027000338"
+    },
+    {
+      "clip_id": "SNGS-027",
+      "file_name": "000563.jpg",
+      "image_id": "2027000563"
+    },
+    {
+      "clip_id": "SNGS-034",
+      "file_name": "000113.jpg",
+      "image_id": "2034000113"
+    },
+    {
+      "clip_id": "SNGS-034",
+      "file_name": "000338.jpg",
+      "image_id": "2034000338"
+    },
+    {
+      "clip_id": "SNGS-034",
+      "file_name": "000563.jpg",
+      "image_id": "2034000563"
+    },
+    {
+      "clip_id": "SNGS-040",
+      "file_name": "000113.jpg",
+      "image_id": "2040000113"
+    },
+    {
+      "clip_id": "SNGS-040",
+      "file_name": "000338.jpg",
+      "image_id": "2040000338"
+    },
+    {
+      "clip_id": "SNGS-040",
+      "file_name": "000563.jpg",
+      "image_id": "2040000563"
+    },
+    {
+      "clip_id": "SNGS-046",
+      "file_name": "000113.jpg",
+      "image_id": "2046000113"
+    },
+    {
+      "clip_id": "SNGS-046",
+      "file_name": "000338.jpg",
+      "image_id": "2046000338"
+    },
+    {
+      "clip_id": "SNGS-046",
+      "file_name": "000563.jpg",
+      "image_id": "2046000563"
+    },
+    {
+      "clip_id": "SNGS-053",
+      "file_name": "000113.jpg",
+      "image_id": "2053000113"
+    },
+    {
+      "clip_id": "SNGS-053",
+      "file_name": "000338.jpg",
+      "image_id": "2053000338"
+    },
+    {
+      "clip_id": "SNGS-053",
+      "file_name": "000563.jpg",
+      "image_id": "2053000563"
+    },
+    {
+      "clip_id": "SNGS-059",
+      "file_name": "000113.jpg",
+      "image_id": "2059000113"
+    },
+    {
+      "clip_id": "SNGS-059",
+      "file_name": "000338.jpg",
+      "image_id": "2059000338"
+    },
+    {
+      "clip_id": "SNGS-059",
+      "file_name": "000563.jpg",
+      "image_id": "2059000563"
+    },
+    {
+      "clip_id": "SNGS-083",
+      "file_name": "000113.jpg",
+      "image_id": "2083000113"
+    },
+    {
+      "clip_id": "SNGS-083",
+      "file_name": "000338.jpg",
+      "image_id": "2083000338"
+    },
+    {
+      "clip_id": "SNGS-083",
+      "file_name": "000563.jpg",
+      "image_id": "2083000563"
+    },
+    {
+      "clip_id": "SNGS-090",
+      "file_name": "000113.jpg",
+      "image_id": "2090000113"
+    },
+    {
+      "clip_id": "SNGS-090",
+      "file_name": "000338.jpg",
+      "image_id": "2090000338"
+    },
+    {
+      "clip_id": "SNGS-090",
+      "file_name": "000563.jpg",
+      "image_id": "2090000563"
+    },
+    {
+      "clip_id": "SNGS-096",
+      "file_name": "000113.jpg",
+      "image_id": "2096000113"
+    },
+    {
+      "clip_id": "SNGS-096",
+      "file_name": "000338.jpg",
+      "image_id": "2096000338"
+    },
+    {
+      "clip_id": "SNGS-096",
+      "file_name": "000563.jpg",
+      "image_id": "2096000563"
+    }
+  ],
+  "selection_rule": "Take the sorted list of clips in splits/eval_frames.json. Choose 10 clips at indices round(i * (N - 1) / 9) for i = 0..9, where N is the number of clips. In each chosen clip take the 2nd, 5th and 8th frame of its manifest frames (sorted by file name). No randomness."
+}
