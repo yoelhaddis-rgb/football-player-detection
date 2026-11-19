@@ -12,6 +12,7 @@ dependencies = []
 
 [project.optional-dependencies]
 dev = ["mypy==1.17.1", "ruff==0.12.0"]
+detect = ["ultralytics==8.4.215"]
 
 [tool.setuptools]
 packages = ["football_audit"]
@@ -24,3 +25,9 @@ line-length = 100
 python_version = "3.11"
 strict = true
 files = ["football_audit"]
+
+# Optional detect extra: treat its packages as untyped so mypy works with and without it.
+[[tool.mypy.overrides]]
+module = ["ultralytics", "ultralytics.*", "torch", "torch.*", "numpy", "numpy.*"]
+follow_imports = "skip"
+ignore_missing_imports = true
