@@ -28,6 +28,28 @@ This picks 10 frames from each of the 58 clips (about 580) and writes their offi
 
 The rule has no randomness. Candidates are frames with `is_labeled` and `has_labeled_person` true. Each clip's full frame range is split into 10 equal segments, and each segment centre takes the nearest unused candidate (the earlier frame on a tie). A clip with fewer candidates keeps all of them and is listed in the summary. The remote reader may transfer up to 512 MiB for this command and fetches each label and frame in one range request.
 
+## Run the pretrained detectors
+
+This runs COCO-pretrained YOLO11n and YOLO11m, without fine-tuning, on the 580 manifest frames and keeps only the "person" class. Ultralytics is optional and licensed AGPL-3.0, so it sits in the `detect` extra and the core package does not need it. Download the frames first (see above).
+
+```sh
+python -m pip install -e '.[detect]'
+python -m football_audit.predict --model yolo11n.pt --limit 2   # quick smoke test, writes yolo11n.limit2.json
+python -m football_audit.predict --model yolo11n.pt
+python -m football_audit.predict --model yolo11m.pt
+```
+
+Weights download into the ignored `weights/` on first use. Each run writes `outputs/predictions/<model>.json` with the configuration (weights SHA-256, library versions, settings, device, manifest SHA-256), the timing (total, mean and median per frame, warm-up excluded; measured end to end per image: JPEG decode, letterbox, inference and NMS, so not model-only latency) and boxes (`x1, y1, x2, y2, score`) in pixels of the original 1920x1080 frame, in manifest order. Frames without detections stay in the file with an empty list. A missing frame stops the run before any inference.
+
+| Setting | Value | Why |
+| --- | --- | --- |
+| `imgsz` | 1280 | Distant players are small and would vanish at 640. Same for both models. |
+| `conf` | 0.05 | Deliberately low. The evaluation sweeps thresholds and computes AP, so no detection may be cut here. |
+| `classes` | `[0]` | COCO "person" only. |
+| `iou` (NMS) | 0.7 | Ultralytics default, recorded. |
+| `max_det` | 300 | Ultralytics default, recorded. |
+| device | `mps` if available, else `cpu` | Override with `--device`. |
+
 ## Read a label summary
 
 Each clip has a file named `SNGS-###/Labels-GameState.json`. Its layout resembles COCO, a common object-detection format. In the checked clip, `SNGS-033`, the CLI found the following structure.
