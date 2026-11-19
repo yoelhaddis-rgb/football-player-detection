@@ -17,6 +17,17 @@ The first command returns 58 IDs under `clip_ids`. The second adds a `label` sec
 
 The source is `valid.zip` (11,169,497,921 bytes) at revision `ce84ee7d9acb2f9fe999ceed2b38e303ffa5efb9`. The CLI asks the server for exact byte ranges. Listing uses about 4.4 MB of ZIP directory information. Selecting `SNGS-033` adds about 2.5 MB of compressed label data. The reader checks the response range and archive size before reading each body. It stops if the host ignores the range or a run would exceed 32 MiB. [Pinned dataset files](https://huggingface.co/datasets/SoccerNet/SN-GSR-2025/tree/ce84ee7d9acb2f9fe999ceed2b38e303ffa5efb9)
 
+## Select the evaluation frames
+
+```sh
+python3 -m football_audit.select_frames
+python3 -m football_audit.select_frames --manifest-only
+```
+
+This picks 10 frames from each of the 58 clips (about 580) and writes their official player, goalkeeper and referee boxes. The tracked file `splits/eval_frames.json` holds only the source revision, the rule, and sorted clip, file name and image IDs. Running it twice gives identical bytes. `--manifest-only` needs the labels (about 150 MB of compressed data) but no frames. A full run also downloads about 150 MB of frames into the ignored `data/eval/frames/` and writes `data/eval/gt_official.json` (boxes as `x1, y1, x2, y2`, plus image size and ignore regions). Balls and other objects are left out and counted in the summary. Frames already on disk with the right size are not fetched again. Use `--archive data/valid.zip` to read a local copy.
+
+The rule has no randomness. Candidates are frames with `is_labeled` and `has_labeled_person` true. Each clip's full frame range is split into 10 equal segments, and each segment centre takes the nearest unused candidate (the earlier frame on a tie). A clip with fewer candidates keeps all of them and is listed in the summary. The remote reader may transfer up to 512 MiB for this command and fetches each label and frame in one range request.
+
 ## Read a label summary
 
 Each clip has a file named `SNGS-###/Labels-GameState.json`. Its layout resembles COCO, a common object-detection format. In the checked clip, `SNGS-033`, the CLI found the following structure.
