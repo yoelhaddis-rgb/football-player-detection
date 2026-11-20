@@ -73,6 +73,39 @@ The rules, exactly:
 
 The `--crosscheck` option (also `python -m football_audit.crosscheck`) compares AP with pycocotools on a variant without referee-ignore: referee boxes and ignore regions are not used and predictions are matched normally. Our own code computes the same variant; both numbers must agree within 0.005, otherwise the command exits with status 1. The core evaluator needs only the standard library; the pycocotools tests skip when it is absent.
 
+## Analyse the errors
+
+```sh
+python -m pip install -e '.[viz]'   # pinned Pillow, only for the overlay images
+python -m football_audit.errors --pred outputs/predictions/yolo11n.json outputs/predictions/yolo11m.json
+```
+
+Every false positive (FP) and false negative (FN) at the operating point (`--conf 0.25`, `--iou 0.5`) gets a category. The matching is `evaluate.match_frame`, the same code as `football_audit.evaluate`, so TP, FP, FN and ignored counts are identical to the results table; the category counts add up to those totals. Output goes to `outputs/errors/<model>/` (ignored by git): `summary.json` and `summary.md` (counts, share of all FP or FN, mean box height per category), `errors.json` (every FP/FN with frame, box, score, tags and primary category), `examples/` and, for the sample model only, `manual_sample.json` and `manual_sample.md`.
+
+Each error gets all tags that apply, plus one primary category: the first match in the order below.
+
+| FN (missed target) | Rule |
+| --- | --- |
+| `poor_localisation` | a prediction with score >= conf has IoU in [0.1, 0.5) with the target (only predictions that are not a TP; a TP for a neighbouring player does not count) |
+| `occluded` | IoU >= 0.3 with another ground-truth person box (target or referee), or >= 50% of its area lies inside one |
+| `small` | height < 50 px (same bucket as the recall table) |
+| `truncated` | the box touches the image border (within 2 px) |
+| `other` | none of the above |
+
+| FP | Rule |
+| --- | --- |
+| `duplicate` | IoU >= 0.5 with a target that is already matched (a second box on one player) |
+| `poor_localisation` | IoU in [0.1, 0.5) with some target |
+| `near_referee` | IoU in [0.1, 0.5) with a referee (not enough to be ignored) |
+| `likely_off_pitch` | no overlap with any ground-truth box and its bottom-centre is more than 10% of the frame width outside the convex hull of all ground-truth bottom-centres in that frame |
+| `unexplained` | everything else: an unlabelled person or a real false alarm |
+
+`likely_off_pitch` is a heuristic for spectators, bench and staff, not a fact. It uses the labelled people as the pitch area, so it does not fire in a frame without labelled people. The 10% margin is generous: in a checked example (SNGS-028, frame 000188) a spectator in the stands just above the advertising boards landed in `unexplained`, so `unexplained` also contains spectators and the off-pitch count is a lower bound. The manual sample measures how often this happens. A filled-in `manual_sample.json` is never overwritten by a rerun. Blur, camera cuts and similar things cannot be computed reliably; that is what the manual sample is for.
+
+Examples (needs the `viz` extra; without Pillow they are skipped with a message): per primary category up to 4 images `examples/<fp|fn>_<category>_<n>.jpg`, chosen without randomness by spreading evenly over the clip/frame order. Each shows the full frame at 1280 px wide with all ground truth (green = matched target, red = missed target, grey = referee) and predictions (blue = TP, orange = FP), and below it a crop around the error at up to 3x. Frames come from `--frames` (default `data/eval/frames`).
+
+Manual sample: `--sample-model` (default `yolo11m`) gets `manual_sample.json` with 20 FP and 20 FN, stratified so each primary category is represented in proportion (at least one each when present) and spread evenly over the clip/frame order. Each row has `id`, frame, `box`, `primary`, `tags`, `crop` (image path) and empty `manual_category` and `note` fields that you fill in; `manual_sample.md` (Dutch) lists the allowed categories.
+
 ## Label frames yourself
 
 For the manual comparison, 30 frames (10 clips, 3 frames each) are chosen by a fixed rule and listed in `splits/manual_frames.json`. You label them in Label Studio without seeing the official boxes, then convert the export to the same schema as `gt_official.json`.
@@ -117,7 +150,7 @@ The tests run offline. Install the development tools once in a virtual environme
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install -e '.[dev,eval]'   # '.[dev]' alone also works; pycocotools tests skip
+python -m pip install -e '.[dev,eval,viz]'   # '.[dev]' alone also works; pycocotools and Pillow tests skip
 python -m unittest discover -s tests -v
 python -m football_audit.artifact_guard
 python -m ruff check .

@@ -13,6 +13,7 @@ dependencies = []
 [project.optional-dependencies]
 dev = ["mypy==1.17.1", "ruff==0.12.0"]
 detect = ["ultralytics==8.4.215"]
+viz = ["Pillow==12.2.0"]
 eval = ["pycocotools==2.0.11", "numpy==2.5.5"]
 
 [tool.setuptools]
@@ -29,6 +30,6 @@ files = ["football_audit"]
 
 # Optional detect extra: treat its packages as untyped so mypy works with and without it.
 [[tool.mypy.overrides]]
-module = ["ultralytics", "ultralytics.*", "torch", "torch.*", "numpy", "numpy.*", "pycocotools", "pycocotools.*"]
+module = ["ultralytics", "ultralytics.*", "torch", "torch.*", "numpy", "numpy.*", "pycocotools", "pycocotools.*", "PIL", "PIL.*"]
 follow_imports = "skip"
 ignore_missing_imports = true
