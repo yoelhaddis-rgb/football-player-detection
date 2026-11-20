@@ -53,6 +53,26 @@ class FrameData:
     referees: list[Box]
     ignore_regions: list[Polygon]
     predictions: list[tuple[float, Box]]
+    width: float = 1920.0
+    height: float = 1080.0
+
+
+@dataclass
+class PredictionOutcome:
+    """What matching decided for one prediction."""
+
+    score: float
+    box: Box
+    status: str  # "tp" | "fp" | "ignored"
+    target: int | None  # index into FrameData.targets when status is "tp"
+
+
+@dataclass
+class FrameMatch:
+    """Per-frame matching result: predictions by score descending, plus per-target scores."""
+
+    predictions: list[PredictionOutcome]
+    target_scores: list[float | None]  # score of the matching prediction, None when unmatched
 
 
 @dataclass
@@ -118,6 +138,16 @@ def _key(frame: dict[str, Any], where: str) -> tuple[str, str]:
     return clip, name
 
 
+def _frame_size(frame: dict[str, Any], where: str, has_boxes: bool) -> tuple[float, float]:
+    """Image size from the GT frame; only a frame without boxes may fall back to 1920x1080."""
+    width, height = frame.get("width"), frame.get("height")
+    if width and height:
+        return float(width), float(height)
+    if has_boxes:
+        raise ValueError(f"{where}: frame has boxes but no width/height")
+    return 1920.0, 1080.0
+
+
 def prepare(
     gt_doc: dict[str, Any], pred_doc: dict[str, Any], allow_subset: bool = False
 ) -> list[FrameData]:
@@ -162,7 +192,14 @@ def prepare(
                 raise ValueError(f"{where}: unknown role {role!r}")
             (targets if role in TARGET_ROLES else referees).append(_box(raw, where))
         frames.append(
-            FrameData(key, targets, referees, _polygons(frame, where), predictions.get(key, []))
+            FrameData(
+                key,
+                targets,
+                referees,
+                _polygons(frame, where),
+                predictions.get(key, []),
+                *_frame_size(frame, where, has_boxes=bool(targets or referees)),
+            )
         )
 
     missing = sorted(seen - predictions.keys())
@@ -176,31 +213,39 @@ def prepare(
     return frames
 
 
+def match_frame(frame: FrameData, threshold: float, ignore_referees: bool = True) -> FrameMatch:
+    """Match one frame at one IoU threshold (see the module docstring)."""
+    taken: list[float | None] = [None] * len(frame.targets)
+    outcomes: list[PredictionOutcome] = []
+    for score, box in sorted(frame.predictions, key=lambda p: -p[0]):
+        best, best_iou = -1, -1.0
+        for index, target in enumerate(frame.targets):
+            if taken[index] is not None:
+                continue
+            value = iou(box, target)
+            if value >= threshold and value > best_iou:
+                best, best_iou = index, value
+        if best >= 0:
+            taken[best] = score
+            outcomes.append(PredictionOutcome(score, box, "tp", best))
+            continue
+        centre = ((box[0] + box[2]) / 2, (box[1] + box[3]) / 2)
+        ignored = ignore_referees and (
+            any(iou(box, ref) >= threshold for ref in frame.referees)
+            or any(_inside(centre, polygon) for polygon in frame.ignore_regions)
+        )
+        outcomes.append(PredictionOutcome(score, box, "ignored" if ignored else "fp", None))
+    return FrameMatch(outcomes, taken)
+
+
 def match_all(frames: list[FrameData], threshold: float, ignore_referees: bool = True) -> Matching:
     """Match every frame at one IoU threshold (see the module docstring)."""
     pooled: list[tuple[float, str]] = []
     targets: list[tuple[float, float | None]] = []
     for frame in frames:
-        taken: list[float | None] = [None] * len(frame.targets)
-        for score, box in sorted(frame.predictions, key=lambda p: -p[0]):
-            best, best_iou = -1, -1.0
-            for index, target in enumerate(frame.targets):
-                if taken[index] is not None:
-                    continue
-                value = iou(box, target)
-                if value >= threshold and value > best_iou:
-                    best, best_iou = index, value
-            if best >= 0:
-                taken[best] = score
-                pooled.append((score, "tp"))
-                continue
-            centre = ((box[0] + box[2]) / 2, (box[1] + box[3]) / 2)
-            ignored = ignore_referees and (
-                any(iou(box, ref) >= threshold for ref in frame.referees)
-                or any(_inside(centre, polygon) for polygon in frame.ignore_regions)
-            )
-            pooled.append((score, "ignored" if ignored else "fp"))
-        targets.extend((t[3] - t[1], taken[i]) for i, t in enumerate(frame.targets))
+        result = match_frame(frame, threshold, ignore_referees)
+        pooled.extend((p.score, p.status) for p in result.predictions)
+        targets.extend((t[3] - t[1], result.target_scores[i]) for i, t in enumerate(frame.targets))
     pooled.sort(key=lambda p: -p[0])  # stable: ties keep frame order
     return Matching(pooled, targets)
 
@@ -270,10 +315,14 @@ def average_precision(matching: Matching) -> float:
     return total / 101
 
 
+def size_bucket(height: float) -> str:
+    return "small" if height < 50 else "medium" if height <= 100 else "large"
+
+
 def size_recall(matching: Matching, conf: float) -> dict[str, dict[str, Any]]:
     stats = {name: {"n": 0, "tp": 0} for name in SIZE_BUCKETS}
     for height, score in matching.targets:
-        name = "small" if height < 50 else "medium" if height <= 100 else "large"
+        name = size_bucket(height)
         stats[name]["n"] += 1
         stats[name]["tp"] += score is not None and score >= conf
     return {name: {**s, "recall": s["tp"] / s["n"] if s["n"] else 0.0} for name, s in stats.items()}
