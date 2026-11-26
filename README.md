@@ -28,7 +28,11 @@ Both models ran on the same 580 images, from the SoccerNet dataset.
 
 Times were measured on a Mac with an Apple chip.
 
+![Scores of both models on the same 580 images](docs/images/models.svg)
+
 **Small players are the hard part.** YOLO11m found about 97% of the players taller than 100 pixels. For players shorter than 50 pixels it found only about 69%.
+
+![Share of players found, by player size](docs/images/recall-by-size.svg)
 
 The models only know the word "person". They can't tell a player from a referee. In my scoring, I count players and goalkeepers. A box around a referee is ignored.
 
@@ -42,6 +46,8 @@ The models only know the word "person". They can't tell a player from a referee.
 4. **Scored them** with my own code. I checked it against pycocotools, and the results matched.
 5. **Looked at the mistakes.** At a confidence of 0.25, YOLO11m missed 493 players and gave 1,160 false alarms. Simple rules sorted these into groups. For example, 238 misses had a box that sat slightly in the wrong place, and 474 false alarms were probably people outside the pitch. These groups are rough guesses from rules. Checking a sample of 40 mistakes by hand is the one step still open.
 
+![What goes wrong: misses and false alarms by group](docs/images/errors.svg)
+
 ## My own labels
 
 I labelled 30 images with Label Studio before I looked at the official labels, and drew 515 boxes. Then I scored both models on those 30 images, once with my labels and once with the official ones.
@@ -52,6 +58,8 @@ I labelled 30 images with Label Studio before I looked at the official labels, a
 | YOLO11m | 0.2741 | 0.2779 | 0.8927 |
 
 My scores are much lower. My boxes often had extra space around the players. In one image I made three boxes tighter. With the same model predictions, each model then got one more correct match.
+
+![Same predictions scored with my labels and with the official labels](docs/images/my-labels-vs-official.svg)
 
 This does not explain the whole gap. My labels and the official ones also differ in which people they include.
 
