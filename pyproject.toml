@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "forward-football-audit"
 version = "0.1.0"
-description = "Inspect the SoccerNet validation split for the Forward Football detection audit"
+description = "Inspect the SoccerNet validation split for a football detection audit"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = []
