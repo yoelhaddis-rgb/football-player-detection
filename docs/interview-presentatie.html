@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forward Football · Interviewvoorbereiding</title>
+<style>
+:root{color-scheme:light;--ink:#163127;--paper:#f6f5ed;--accent:#cde580}
+*{box-sizing:border-box}
+body{margin:0;background:#10261e;color:var(--ink);font:clamp(16px,1.8vw,22px)/1.55 system-ui,sans-serif}
+main,nav{width:min(1060px,94vw);margin:1rem auto}
+header{color:#eff7e1;margin:2rem 0 1rem;font-weight:650}
+section{background:var(--paper);padding:clamp(1.35rem,5vw,4rem);margin-bottom:1rem;border-radius:1rem;min-height:25rem}
+h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.02;letter-spacing:-.035em;margin:0 0 .4em}
+h1{font-size:clamp(3rem,8vw,6rem)}
+h2{font-size:clamp(2.2rem,5vw,4rem)}
+p{max-width:66ch}
+details{border-top:2px solid #c5cbbc;margin-top:1.4rem;padding-top:1rem}
+summary{cursor:pointer;font-weight:700}
+summary:focus-visible,button:focus-visible{outline:3px solid #327448;outline-offset:4px}
+nav{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;color:var(--paper);font-size:1rem}
+nav[hidden]{display:none}
+button{font:inherit;background:var(--accent);color:var(--ink);border:0;border-radius:.4rem;padding:.5em .8em;cursor:pointer}
+button:disabled{opacity:.55;cursor:default}
+figure{margin:1rem 0;font-size:.85em;max-width:470px}
+figcaption{font-weight:700}
+.bar{display:grid;grid-template-columns:5rem minmax(80px,1fr) 4rem;align-items:center;gap:.6rem}
+meter{width:100%;height:1rem;accent-color:#39794d}
+@media print{body{background:white;font-size:15pt}nav,header{display:none}section,section[hidden]{display:block;break-after:page;min-height:0}details:not([open])>:not(summary){display:block}}
+</style>
+</head>
+<body><main>
+<header>Interviewvoorbereiding · Forward Football</header>
+<section aria-label="Titel"><h1>Spelers vinden op tv-beelden</h1>
+<p>Van 580 evaluatiebeelden naar één vraag die je zelf kunt beantwoorden. Wat verandert er aan de score als je het kader strakker tekent?</p>
+<p>Open op elke dia het voorbeeldantwoord nadat je de vraag hardop hebt beantwoord.</p></section>
+<section aria-labelledby="dia-1"><h2 id="dia-1">Het project in een minuut</h2><p>Ik onderzocht hoe goed bestaande modellen voetballers vinden op tv-beelden. Ik vergeleek YOLO11n en YOLO11m op 580 beelden en labelde zelf 30 beelden. Het grotere model scoorde beter. Kleine spelers bleven lastig. Mijn eigen labels lieten zien hoeveel de beoordeling afhangt van de plek en grootte van een kader.</p><details><summary>Wat heb jij zelf gedaan?</summary><p>Ik heb 30 beelden in Label Studio gelabeld en na feedback kaders aangepast. Ik kan de opzet en resultaten van de audit uitleggen. Bij de code hielpen AI-agents met bouwen en reviewen. In de pull requests is terug te zien hoe die wijzigingen tot stand kwamen.</p></details></section>
+<section aria-labelledby="dia-2"><h2 id="dia-2">Wat wil je precies meten?</h2><p>Detectie betekent een kader om een persoon op één beeld. Voor deze opdracht zijn veldspelers én keepers doelpersonen. De modellen geven één algemene klasse terug, person. Scheidsrechters krijgen in de referentie een apart label zodat een passende voorspelling genegeerd kan worden.</p><details><summary>Zou je hiermee ook kunnen zeggen wie speler nummer 10 is?</summary><p>Voor deze audit hebben we alleen locatie per beeld gemeten. Identiteit zou eigen labels en een apart experiment nodig hebben. Wie dezelfde speler is over meerdere beelden is een trackingvraag.</p></details></section>
+<section aria-labelledby="dia-3"><h2 id="dia-3">Waarom SoccerNet?</h2><p>SoccerNet GSR-2025 bevat voetbalbeelden en officiële annotaties. Die labels zijn de referentie: de set kaders waarmee je voorspellingen vergelijkt. De validatieset bevat 58 clips. De bronversie is vastgelegd, zodat iemand dezelfde selectie opnieuw kan maken.</p><details><summary>Zijn officiële labels altijd perfect?</summary><p>Ze zijn een nuttige vaste referentie. Annotatoren kunnen verschillen over afsnijding, zichtbare delen en randgevallen. Bij een afwijking moet je de beelden en de labelregels bekijken.</p></details></section>
+<section aria-labelledby="dia-4"><h2 id="dia-4">De inventaris en de ZIP</h2><p>De validatie-ZIP is ongeveer 11 GB. Een ZIP heeft achterin een inhoudsopgave. Met een HTTP range request vraag je de benodigde bytes op. Eerst lees je de inhoudsopgave. Daarna kun je gericht de gecomprimeerde labels van één clip ophalen.</p><details><summary>Hoe voorkom je dat een server toch de hele ZIP terugstuurt?</summary><p>De reader controleert of de reactie het juiste bytebereik en de verwachte archiefgrootte heeft. Hij stopt als de server het bereik negeert of de ingestelde limiet wordt overschreden.</p></details></section>
+<section aria-labelledby="dia-5"><h2 id="dia-5">Van 58 clips naar 580 frames</h2><p>Per clip werden tien momenten verspreid over de tijd gekozen. Het script neemt rond elk segmentmidden het dichtstbijzijnde ongebruikte beeld met officiële persoonslabels. Bij gelijke afstand wint het eerdere beeld. Een manifest bewaart de clip- en frame-ID’s en de bronversie.</p><details><summary>Wat win je met deze vaste selectie en wat mis je?</summary><p>De modellen krijgen exact dezelfde beelden en iemand kan de steekproef reproduceren. De selectie vraagt om gelabelde personen. De resultaten zeggen daardoor minder over lege beelden en andere tv-broadcasts.</p></details></section>
+<section aria-labelledby="dia-6"><h2 id="dia-6">Van beeld naar voorspelling</h2><p>Beide modellen komen met COCO-gewichten. Ze kregen dezelfde beelden, invoergrootte 1280 en dezelfde instellingen. Er was geen extra training. De uitvoer bevat voor elk kader vier pixelcoördinaten en een confidence-score. Een lage opslagdrempel van 0,05 laat later verschillende drempels vergelijken.</p><details><summary>Waarom dezelfde instellingen?</summary><p>Als ik tegelijk het model en de invoergrootte verander, weet ik niet welke wijziging de score beïnvloedde. Met gelijke instellingen kan ik de modellen onder dezelfde omstandigheden vergelijken.</p></details></section>
+<section aria-labelledby="dia-7"><h2 id="dia-7">Hoe een kader een match wordt</h2><p>IoU is het gedeelde stuk van twee kaders gedeeld door de oppervlakte van beide samen. Bij een gezamenlijke oppervlakte van 200 pixel² en een gedeelde oppervlakte van 100 pixel² is de IoU 0,50. De evaluator verwerkt eerst voorspellingen met hoge confidence. Elk referentiekader mag één keer worden gekoppeld.</p><details><summary>YOLO tekent twee kaders rond dezelfde speler. Kunnen beide goed tellen?</summary><p>Eén kader kan die speler matchen. Het tweede blijft over en is doorgaans een vals alarm, tenzij een toepasselijke negeerregel het wegfiltert.</p></details></section>
+<section aria-labelledby="dia-8"><h2 id="dia-8">Precision, recall en F1</h2><p>Bij confidence 0,25 en IoU 0,50 kreeg YOLO11m 8.105 matches, 1.160 valse alarmen en 493 gemiste doelpersonen. Precision is 8.105 gedeeld door 9.265, ongeveer 87,5%. Recall is 8.105 gedeeld door 8.598, ongeveer 94,3%. F1 combineert precision en recall.</p><details><summary>Wat gebeurt er meestal als je de confidence-drempel verhoogt?</summary><p>Je houdt minder voorspellingen over. Daardoor kunnen valse alarmen verdwijnen, maar ook echte spelers. Recall kan dus dalen. Precision kan stijgen als vooral zwakke valse alarmen verdwijnen.</p></details></section>
+<section aria-labelledby="dia-9"><h2 id="dia-9">Wat AP meet</h2><p>AP vat samen hoe precision en recall veranderen als je de confidence-drempel doorloopt. Bij AP@0.50 is de matchgrens voor de kaders IoU 0,50. AP@0.50–0.95 middelt de AP over tien matchgrenzen. Strengere grenzen vragen preciezere kaders.</p><details><summary>Is een AP van 0,922 hetzelfde als 92,2% van de spelers gevonden?</summary><p>Voor het aandeel gevonden spelers gebruik ik recall bij een gekozen drempel. AP vat de precision-recallcurve samen. Daarom noem ik de naam, drempel en context bij een cijfer.</p></details></section>
+<section aria-labelledby="dia-10"><h2 id="dia-10">Scheidsrechters en de onafhankelijke controle</h2><p>Een passende speler krijgt voorrang. Een overgebleven voorspelling die voldoende overeenkomt met een scheidsrechter kan worden genegeerd. Zo telt de taak alleen spelers en keepers als doelpersonen. Voor de pycocotools-controle draaiden beide evaluatoren op exact dezelfde variant met referee-ignore uitgeschakeld.</p><details><summary>Maak je de score daarmee mooier?</summary><p>De regel hoort bij de definitie van deze taak en staat in de documentatie. Hij maakt de score hoger dan een toepassing waarin elk kader om een scheidsrechter een vals alarm is. Als dat in productie telt, zou ik beide varianten rapporteren.</p></details></section>
+<section aria-labelledby="dia-11"><h2 id="dia-11">Het resultaat op 580 beelden</h2><p>YOLO11n haalde AP@0.50 van 0,886 en YOLO11m 0,922. Voor de strengere AP kwam dat uit op 0,557 en 0,625. Op deze MPS-machine was de gemiddelde tijd per beeld 31 ms en 124 ms. De meting omvat openen, voorbereiden, inferentie en nabewerking.</p><figure><figcaption>AP@0.50 op 580 beelden</figcaption><div class="bar"><span>YOLO11n</span><meter min="0" max="100" value="88.6" aria-label="YOLO11n"></meter><span>88,6%</span></div><div class="bar"><span>YOLO11m</span><meter min="0" max="100" value="92.2" aria-label="YOLO11m"></meter><span>92,2%</span></div></figure><details><summary>Welk model zou je kiezen?</summary><p>Voor kwaliteit op deze set kies ik eerder 11m. Voor een krap tijdsbudget kan 11n praktischer zijn. Ik wil eerst de maximale vertraging, hardware en gewenste recall weten en onder die omstandigheden opnieuw meten.</p></details></section>
+<section aria-labelledby="dia-12"><h2 id="dia-12">Welke spelers worden gemist?</h2><p>Bij confidence 0,25 en IoU 0,50 vond YOLO11m ongeveer 69% van de doelpersonen met kaders onder 50 pixels hoog en 97% boven 100 pixels. Verre spelers hebben minder detail. Op een druk beeld kunnen spelers elkaar ook deels bedekken.</p><figure><figcaption>Recall van YOLO11m per grootte</figcaption><div class="bar"><span>Klein</span><meter min="0" max="100" value="69" aria-label="Klein"></meter><span>69%</span></div><div class="bar"><span>Groot</span><meter min="0" max="100" value="97" aria-label="Groot"></meter><span>97%</span></div></figure><details><summary>Hoe zou je testen of grotere invoer helpt?</summary><p>Draai één model met twee invoergroottes op dezelfde beelden. Vergelijk recall per grootte, AP en verwerkingstijd. Bekijk een paar misses om te zien of de extra pixels echt bruikbare details bieden.</p></details></section>
+<section aria-labelledby="dia-13"><h2 id="dia-13">Fouten sorteren</h2><p>De regels vonden bij 238 van de 493 misses een aanwijzing voor slechte kaderplaatsing. Van 1.160 valse alarmen waren er 474 volgens de regels waarschijnlijk buiten het veld. Een fout kan meerdere kenmerken hebben. De hoofdgroep volgt een vaste volgorde.</p><details><summary>Kun je dan zeggen dat 474 voorspellingen zeker publiek of staf waren?</summary><p>De 474 komen uit een heuristiek, een praktische benadering. Een speler bij de lijn kan worden verward met iemand daarbuiten. Ik zou de beelden controleren. Er staat een steekproef van 20 valse alarmen en 20 misses klaar voor handmatige indeling.</p></details></section>
+<section aria-labelledby="dia-14"><h2 id="dia-14">Mijn eigen labels</h2><p>Ik labelde 30 beelden uit 10 clips voordat ik de officiële kaders bekeek. Ik tekende 515 kaders voor spelers, keepers en scheidsrechters. Bij een deels zichtbare speler teken je alleen om wat je ziet. Na export zet het conversiescript percentages om naar pixels en controleert het onder meer of alle gekozen beelden aanwezig zijn.</p><details><summary>Waarom blind labelen?</summary><p>Als ik de referentiekaders al zie, kan ik onbewust hun keuzes overnemen. Door eerst zelf te tekenen kan ik achteraf zien waar onze keuzes verschillen.</p></details></section>
+<section aria-labelledby="dia-15"><h2 id="dia-15">Dezelfde voorspelling, ander label</h2><p>Op dezelfde 30 beelden haalde YOLO11m AP@0.50 van 0,2741 met mijn eerste export en 0,8927 met officiële labels. Mijn kaders bevatten vaker ruimte om het lichaam. Ook de verzameling doelkaders verschilt: 468 voor spelers en keepers in mijn export tegenover 486 in de officiële selectie.</p><figure><figcaption>AP@0.50 van YOLO11m op dezelfde 30 beelden</figcaption><div class="bar"><span>Eigen</span><meter min="0" max="100" value="27.41" aria-label="Eigen"></meter><span>27,41%</span></div><div class="bar"><span>SoccerNet</span><meter min="0" max="100" value="89.27" aria-label="SoccerNet"></meter><span>89,27%</span></div></figure><details><summary>Hoe check je of ruimte rond de speler een rol speelt?</summary><p>Leg één modelkader naast mijn kader en de officiële versie. Bereken de IoU voor beide. Kijk daarna naar het beeld om te controleren waar de kaders afwijken. Herhaal dat bij meer voorbeelden voor een sterkere conclusie.</p></details></section>
+<section aria-labelledby="dia-16"><h2 id="dia-16">Wat mijn herziening opleverde</h2><p>Ik maakte drie kaders strakker op één beeld. Het keeperskader ging van 89 × 144 naar 45 × 98 pixels. Met dezelfde YOLO-voorspellingen kreeg elk model één extra geldige match bij confidence 0,25 en IoU 0,50. De AP van YOLO11m ging van 0,2741 naar 0,2779.</p><details><summary>Heb je het model daarmee verbeterd?</summary><p>Ik heb mijn annotaties aangepast. De voorspellingen bleven dezelfde. De proef toont hoeveel de uitslag kan veranderen door een wijziging in de referentie.</p></details></section>
+<section aria-labelledby="dia-17"><h2 id="dia-17">Hoe iemand het kan herhalen</h2><p>De README vertelt het verhaal. De technische handleiding geeft de stappen en instellingen. De manifesten leggen vast welke beelden gebruikt werden. CI draait offline tests op Python 3.11 en 3.13. Ruwe beelden, annotaties, gewichten en per-frame-uitvoer blijven lokaal.</p><details><summary>Hoe test je de pipeline zonder tv-beelden of internet?</summary><p>Maak een kleine synthetische ZIP en voorbeeldkaders met verwachte uitkomsten. Zo test je de leeslogica en meetregels. Een aparte run met de echte dataset geeft de modelresultaten.</p></details></section>
+<section aria-labelledby="dia-18"><h2 id="dia-18">Wat zou ik hierna doen?</h2><p>De modelvergelijking en labelproef zijn uitgevoerd. De 40 voorbeeldfouten wachten op handmatige indeling. Ik zou eerst die voorbeelden bekijken, dan één gerichte verbetering kiezen en die testen met dezelfde meetregels. Voor tracking of een live toepassing zou ik daarna aparte tests plannen.</p><details><summary>Hoe zou je voorkomen dat je te veel op deze steekproef afstemt?</summary><p>Gebruik deze fouten om een hypothese te vormen en leg vooraf vast hoe je die meet. Toets de verbetering op andere clips die je tijdens het kiezen niet hebt gebruikt.</p></details></section>
+<section aria-labelledby="dia-19"><h2 id="dia-19">Oefen je verhaal hardop</h2><p>Begin met de vraag. Noem daarna je meetopzet, één resultaat en één beperking. Sluit af met jouw eigen labelproef. Probeer dit in één minuut en leg daarna dezelfde kern uit alsof je gesprekspartner nog nooit van YOLO heeft gehoord.</p><details><summary>Wat was je belangrijkste inzicht?</summary><p>YOLO11m scoorde op deze set hoger, vooral met de officiële labels. Mijn labelproef liet zien waarom ik ook voorbeelden moet bekijken: een lage score kan deels komen door de manier waarop de kaders zijn getekend. Bij één beeld kon ik dat testen door drie kaders aan te passen en met dezelfde voorspellingen opnieuw te meten.</p></details></section>
+</main>
+<nav aria-label="Dianavigatie" hidden><button type="button" id="prev">Vorige</button><button type="button" id="next">Volgende</button><span id="progress" aria-live="polite"></span><button type="button" id="all">Alle dia’s</button></nav>
+<script>
+const slides = Array.from(document.querySelectorAll('main section'));
+const prev = document.getElementById('prev');
+const next = document.getElementById('next');
+const all = document.getElementById('all');
+const progress = document.getElementById('progress');
+let index = 0;
+let showAll = false;
+function render() {
+  slides.forEach((slide, position) => { slide.hidden = !showAll && position !== index; });
+  prev.disabled = showAll || index === 0;
+  next.disabled = showAll || index === slides.length - 1;
+  all.textContent = showAll ? 'Eén dia' : 'Alle dia’s';
+  progress.textContent = showAll ? slides.length + ' dia’s' : (index + 1) + ' / ' + slides.length;
+}
+function move(step) {
+  if (showAll) return;
+  index = Math.max(0, Math.min(slides.length - 1, index + step));
+  render();
+  window.scrollTo(0, 0);
+}
+prev.addEventListener('click', () => move(-1));
+next.addEventListener('click', () => move(1));
+all.addEventListener('click', () => { showAll = !showAll; render(); });
+document.addEventListener('keydown', (event) => {
+  if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  if (event.key === 'ArrowLeft') move(-1);
+  if (event.key === 'ArrowRight') move(1);
+});
+document.querySelector('nav').hidden = false;
+render();
+</script></body></html>
