@@ -1,1 +1,1 @@
-"""Tools for the Forward Football detection audit."""
+"""Tools for the football detection audit."""

@@ -37,14 +37,14 @@ Tip: kies een vaste volgorde, bijvoorbeeld van links naar rechts. Dan mis je min
 Label Studio staat in een aparte omgeving (versie 1.23.2), buiten de projectmap. Opnieuw installeren kan zo:
 
 ```sh
-python3 -m venv /Users/yh/.t3/projects/forward-football/.venv-labelstudio
-/Users/yh/.t3/projects/forward-football/.venv-labelstudio/bin/pip install label-studio==1.23.2
+python3 -m venv .venv-labelstudio
+.venv-labelstudio/bin/pip install label-studio==1.23.2
 ```
 
 1. Ga in de terminal naar de projectmap. Alle commando's hieronder starten vanuit deze map:
 
    ```sh
-   cd /Users/yh/.t3/projects/forward-football
+   cd <path-to-this-repository>
    ```
 
    Maak de bestanden klaar (eenmalig, en alleen als `data/manual` nog niet bestaat; bij jou staat hij er al):
@@ -61,7 +61,7 @@ python3 -m venv /Users/yh/.t3/projects/forward-football/.venv-labelstudio
    ```sh
    export LABEL_STUDIO_LOCAL_FILES_SERVING_ENABLED=true
    export LABEL_STUDIO_LOCAL_FILES_DOCUMENT_ROOT="$PWD/data/manual"
-   /Users/yh/.t3/projects/forward-football/.venv-labelstudio/bin/label-studio start --port 8089
+   .venv-labelstudio/bin/label-studio start --port 8089
    ```
 
    De browser opent op <http://localhost:8089>. Maak de eerste keer een account aan (dat blijft lokaal op je computer). Stoppen doe je later met Ctrl+C in dit venster.
@@ -69,7 +69,7 @@ python3 -m venv /Users/yh/.t3/projects/forward-football/.venv-labelstudio
 3. Maak een project: **Create Project** en geef het een naam, bijvoorbeeld `Handmatig 30 beelden`.
 4. Tabblad **Labeling Setup**: kies **Custom template**, kies **Code**, plak de volledige inhoud van `data/manual/label_config.xml` en klik **Save**. Je ziet nu drie labels: `player`, `goalkeeper`, `referee` (sneltoetsen 1, 2 en 3).
 5. Tabblad **Data Import** (of **Import** in het project): sleep `data/manual/tasks.json` erin en klik **Import**. Je ziet 30 taken.
-6. Geef Label Studio toestemming om de beelden te lezen. Zonder deze stap zie je een kapot plaatje (getest met versie 1.23.2). Ga naar **Settings → Cloud Storage → Add Source Storage**, kies **Local files** en vul bij **Absolute local path** in: `/Users/yh/.t3/projects/forward-football/data/manual/images`. Zet **Treat every bucket object as a source file** uit en klik **Add Storage**. Klik daarna **niet** op **Sync Storage**, want dan krijg je 30 dubbele taken.
+6. Geef Label Studio toestemming om de beelden te lezen. Zonder deze stap zie je een kapot plaatje (getest met versie 1.23.2). Ga naar **Settings → Cloud Storage → Add Source Storage**, kies **Local files** en vul bij **Absolute local path** in: `<path-to-this-repository>/data/manual/images`. Zet **Treat every bucket object as a source file** uit en klik **Add Storage**. Klik daarna **niet** op **Sync Storage**, want dan krijg je 30 dubbele taken.
 7. Open een taak en controleer dat het beeld zichtbaar is. Zie je nog steeds een kapot plaatje, dan zijn de twee variabelen uit stap 2 niet gezet. Stop Label Studio en start opnieuw vanuit de projectmap.
 8. Klik op een taak en teken: kies een label (toets 1, 2 of 3) en sleep een vakje. Klik **Submit** na elk beeld. Dien elk beeld maar één keer in.
 

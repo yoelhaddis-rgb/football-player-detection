@@ -1,4 +1,4 @@
-# Working on a Forward Football ticket
+# Working on a ticket
 
 1. Read the Orbit ticket, its acceptance criteria and the approved data plan. Each ticket has a measurable completion condition, a type and a requested builder label. Use its Orbit branch name and set it to In Progress.
 2. Record who actually builds the change. Small documentation tickets may use Haiku and implementation tickets typically use Sonnet. Follow the ticket owner’s model choice. If a model is unavailable, record the approved fallback, provider, reasoning effort and reason in Orbit and the model log.
