@@ -26,7 +26,7 @@ Time per frame was measured on a Mac with Apple silicon (MPS).
 1. **Looked at the data first.** The dataset (SoccerNet GSR-2025) is one 11 GB zip. I wrote a reader that fetches only the parts it needs with HTTP range requests.
 2. **Fixed the test frames.** 10 frames from each of the 58 clips by a deterministic rule with no randomness, saved in [`splits/eval_frames.json`](splits/eval_frames.json).
 3. **Ran both models** as-is, with the same settings and no training.
-4. **Scored them** with my own AP code, cross-checked against pycocotools. The 154 tests, ruff and strict mypy run in CI.
+4. **Scored them** with my own AP code, cross-checked against pycocotools. The 155 tests, ruff and strict mypy run in CI.
 5. **Looked at the errors.** At confidence 0.25, YOLO11m missed 493 players and gave 1,160 false alarms. Simple rules sort these into groups, such as poor localisation (238 misses) and probably off-pitch people (474 false alarms).
 
 ## Decisions
