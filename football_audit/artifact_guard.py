@@ -56,11 +56,22 @@ PROTECTED_SUFFIXES = frozenset(
         ".safetensors",
     }
 )
+# Explicit exceptions: a freely licensed (Wikimedia Commons) photo with model boxes drawn on it.
+# It contains no SoccerNet material. Add to this list only with a licence note in the README.
+ALLOWED_FILES = frozenset({"docs/img/detection-example.jpg"})
+
+
+def size_reason(size_bytes: int) -> str | None:
+    if size_bytes > SIZE_LIMIT_BYTES:
+        return f"file is larger than {SIZE_LIMIT_BYTES // (1024 * 1024)} MiB"
+    return None
 
 
 def protected_file_reason(path: str, size_bytes: int) -> str | None:
     """Return why a tracked path is protected, or None when it is safe to track."""
     normalized = PurePosixPath(path)
+    if path in ALLOWED_FILES:
+        return size_reason(size_bytes)
     if any(part in PROTECTED_DIRECTORIES for part in normalized.parts):
         return "file is inside a local-only data/output directory"
     if normalized.name == "Labels-GameState.json":
@@ -69,9 +80,7 @@ def protected_file_reason(path: str, size_bytes: int) -> str | None:
         return None
     if normalized.suffix.lower() in PROTECTED_SUFFIXES:
         return f"{normalized.suffix.lower()} is treated as a local data artifact"
-    if size_bytes > SIZE_LIMIT_BYTES:
-        return f"file is larger than {SIZE_LIMIT_BYTES // (1024 * 1024)} MiB"
-    return None
+    return size_reason(size_bytes)
 
 
 def main() -> int:
