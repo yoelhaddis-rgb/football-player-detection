@@ -134,6 +134,24 @@ python3 -m football_audit.labeling convert data/manual/export.json
 
 Label Studio is installed separately. Step-by-step instructions (in Dutch) are in the [labelling guide](labeling-guide.md).
 
+## Reference results
+
+The numbers quoted in the README. Official labels, 580 frames, `imgsz` 1280, Mac with Apple silicon (MPS).
+
+| Model | AP@0.5 | AP@[.5:.95] | Time per frame |
+| --- | ---: | ---: | ---: |
+| YOLO11n | 0.886 | 0.557 | 31 ms |
+| YOLO11m | 0.922 | 0.625 | 124 ms |
+
+- Recall by size for YOLO11m (confidence 0.25, IoU 0.5): about 97% of the players taller than 100 pixels, about 69% of the players shorter than 50 pixels.
+- Error analysis at confidence 0.25, YOLO11m: 493 missed players and 1,160 false alarms. 238 of the misses have a box that sits slightly in the wrong place (`poor_localisation`), and 474 of the false alarms are probably people outside the pitch. These groups are rough guesses from rules.
+- Own labels: 30 images, 515 boxes, drawn in Label Studio before looking at the official labels. AP@0.5 on those 30 images:
+
+| Model | My first labels | My fixed labels | Official labels |
+| --- | ---: | ---: | ---: |
+| YOLO11n | 0.2064 | 0.2076 | 0.8544 |
+| YOLO11m | 0.2741 | 0.2779 | 0.8927 |
+
 ## What is inside a label file
 
 Each clip has a file `SNGS-###/Labels-GameState.json`. Its layout looks like COCO, a common format for detection data. This is what the tool found in clip `SNGS-033`:
@@ -169,4 +187,4 @@ python -m mypy
 python -m pip wheel --no-deps . --wheel-dir dist
 ```
 
-The [project workflow](sdlc.md) describes the checks and reviews for each ticket.
+The [project workflow](internal/sdlc.md) describes the checks and reviews for each ticket.

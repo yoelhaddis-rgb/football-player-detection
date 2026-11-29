@@ -16,6 +16,7 @@ artifacts/
 *.jsonl
 Labels-GameState.json
 *.jpg
+!docs/img/detection-example.jpg
 *.jpeg
 *.png
 *.bmp

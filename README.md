@@ -1,78 +1,68 @@
-# Finding football players in TV footage
+# Football player detection audit
 
-A personal project where I test how well two ready-made AI models find players in football TV images. I measured the results, looked at where the models fail, and checked how much my own hand-drawn labels change the score.
+Auditing YOLO11 person detection on broadcast football: an honest evaluation, with a custom AP metric verified against pycocotools.
 
-## In short
+![YOLO11m person detections (orange boxes) on a women's World Cup match photo](docs/img/detection-example.jpg)
 
-- I tested two models, YOLO11n (small, fast) and YOLO11m (bigger, slower), on 580 images from 58 football clips.
-- The bigger model finds more players, but takes about four times as long.
-- Both models struggle with players who are far away and look small.
-- I labelled 30 images myself. My score was much lower than the official one, partly because I drew my boxes loosely. This taught me that the answer key you measure against matters as much as the model.
-
-## What this project shows
-
-- Setting up a fair test: same images, same settings, everything written down so someone else can repeat it.
-- Writing the scoring code myself, and checking it against a well-known library. Both gave the same numbers.
-- Looking at the mistakes, not only at one score.
-- Working with data that is too big to download: I read only the small parts I needed from an 11 GB file.
-- Python, automatic tests, and checks that run on GitHub for every change.
+*Illustration only: YOLO11m, `imgsz` 1280, confidence 0.25, class "person", drawn by [`scripts/render_example.py`](scripts/render_example.py). The photo is not from SoccerNet. "Germany vs Spain women world cup 2019" by [Liondartois](https://commons.wikimedia.org/wiki/User:Liondartois), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Germany_vs_Spain_women_world_cup_2019.jpg). Boxes added; this version is shared under the same licence. Note the bench staff that are also detected as "person".*
 
 ## Results
 
-Both models ran on the same 580 images, from the SoccerNet dataset.
+The two COCO-pretrained models were evaluated as they come (no training) on the same 580 SoccerNet frames from 58 clips, against the official labels. Players and goalkeepers are the targets.
 
-| Model | Score at IoU 0.50 (AP) | Stricter score, IoU 0.50–0.95 (AP) | Time per image |
+| Model | AP@0.5 | AP@[.5:.95] | Time per frame |
 | --- | ---: | ---: | ---: |
 | YOLO11n | 0.886 | 0.557 | 31 ms |
 | YOLO11m | 0.922 | 0.625 | 124 ms |
 
-Times were measured on a Mac with an Apple chip.
+Time per frame was measured on a Mac with Apple silicon (MPS).
 
-![Scores of both models on the same 580 images](docs/images/models.svg)
-
-**Small players are the hard part.** YOLO11m found about 97% of the players taller than 100 pixels. For players shorter than 50 pixels it found only about 69%.
-
-![Share of players found, by player size](docs/images/recall-by-size.svg)
-
-The models only know the word "person". They can't tell a player from a referee. In my scoring, I count players and goalkeepers. A box around a referee is ignored.
-
-*What do the scores mean?* A box counts as correct when it overlaps enough with the official box. The overlap is called IoU: the area the two boxes share, divided by the area they cover together. AP is one number that sums up how well the model does at every confidence level.
+- Recall for small players (under 50 px tall) is about 69% for YOLO11m (confidence 0.25), against about 97% for large players (over 100 px).
+- My own AP code agrees with pycocotools to within 1e-5.
+- On 30 frames that I labelled myself, blind, AP is 0.2064 to 0.2779 for the two models, against 0.8544 to 0.8927 on the same frames with the official labels. The answer key matters as much as the model.
 
 ## What I did
 
-1. **Looked at the data first.** The dataset (SoccerNet GSR-2025) is one 11 GB zip file. I wrote a small tool that reads only the parts I needed.
-2. **Picked the test images.** From each clip I took 10 images, spread evenly. The list is saved in this repository, so anyone gets the same images.
-3. **Ran both models** as they come, with no extra training and the same settings.
-4. **Scored them** with my own code. I checked it against pycocotools, and the results matched.
-5. **Looked at the mistakes.** At a confidence of 0.25, YOLO11m missed 493 players and gave 1,160 false alarms. Simple rules sorted these into groups. For example, 238 misses had a box that sat slightly in the wrong place, and 474 false alarms were probably people outside the pitch. These groups are rough guesses from rules. Checking a sample of 40 mistakes by hand is the one step still open.
+1. **Looked at the data first.** The dataset (SoccerNet GSR-2025) is one 11 GB zip. I wrote a reader that fetches only the parts it needs with HTTP range requests.
+2. **Fixed the test frames.** 10 frames from each of the 58 clips by a deterministic rule with no randomness, saved in [`splits/eval_frames.json`](splits/eval_frames.json).
+3. **Ran both models** as-is, with the same settings and no training.
+4. **Scored them** with my own AP code, cross-checked against pycocotools. The 154 tests, ruff and strict mypy run in CI.
+5. **Looked at the errors.** At confidence 0.25, YOLO11m missed 493 players and gave 1,160 false alarms. Simple rules sort these into groups, such as poor localisation (238 misses) and probably off-pitch people (474 false alarms).
 
-![What goes wrong: misses and false alarms by group](docs/images/errors.svg)
+## Decisions
 
-## My own labels
+| Decision | Alternative | Why |
+| --- | --- | --- |
+| Measure only, no training | Fine-tune straight away | An honest baseline first; otherwise you cannot tell whether an improvement is real |
+| `imgsz` 1280 | Default 640, faster | Far-away players are only a few pixels tall at 640 and cannot be found |
+| Confidence threshold 0.05 | Default 0.25 | AP sweeps all thresholds itself, so nothing is thrown away beforehand |
+| Own metric code plus a cross-check | pycocotools only | I understand every line, and the check shows it is right (difference below 1e-5) |
+| Referees are ignored | Count them as errors | The model only knows "person"; counting a box on a referee as an error punishes it for something it never learned. This raises the score slightly, and the docs say so |
+| Fixed rule for the frames | Random selection | No cherry-picking; every run uses the same 580 frames |
 
-I labelled 30 images with Label Studio before I looked at the official labels, and drew 515 boxes. Then I scored both models on those 30 images, once with my labels and once with the official ones.
+## Limitations
 
-| Model | My first labels | My fixed labels | Official labels |
-| --- | ---: | ---: | ---: |
-| YOLO11n | 0.2064 | 0.2076 | 0.8544 |
-| YOLO11m | 0.2741 | 0.2779 | 0.8927 |
+- No training: this is an audit of ready-made models, not an improved detector.
+- The error taxonomy is heuristic: rules, not facts. The manual check of a sample of 40 mistakes is still open.
+- The 30 self-labelled frames come from a single labeller (me), and I drew loose boxes, so that comparison is only partly about the models.
+- No confidence intervals are reported.
+- The images, labels and model files are not in the repository (SoccerNet data is research-only). Rerunning needs your own SoccerNet access.
 
-My scores are much lower. My boxes often had extra space around the players. In one image I made three boxes tighter. With the same model predictions, each model then got one more correct match.
+## Reproduce
 
-![Same predictions scored with my labels and with the official labels](docs/images/my-labels-vs-official.svg)
+```sh
+python3 -m football_audit.select_frames                     # 580 frames, needs SoccerNet access
+python -m pip install -e '.[detect]' && python -m football_audit.predict --model yolo11m.pt   # also yolo11n.pt
+python -m pip install -e '.[eval]' && python -m football_audit.evaluate --pred outputs/predictions/yolo11n.json outputs/predictions/yolo11m.json --crosscheck
+```
 
-This does not explain the whole gap. My labels and the official ones also differ in which people they include.
+Every step, setting and scoring rule is in [`docs/reproduce.md`](docs/reproduce.md).
 
-## What I would do next
+## Licenses
 
-Check the 40 sample mistakes by hand, pick one fix, and test it with the same scoring rules.
+- My own code: MIT, see [`LICENSE`](LICENSE).
+- Ultralytics YOLO is AGPL-3.0. It is an optional extra and is kept out of the core package.
+- SoccerNet GSR-2025 data is listed under GPL-3.0 and is for research use; no SoccerNet frames are published here.
+- Example photo: CC BY-SA 4.0, see the credit above.
 
-## Run it yourself
-
-- [Step-by-step guide with all commands](docs/reproduce.md)
-- [List of the 580 test images](splits/eval_frames.json) and [the 30 images I labelled](splits/manual_frames.json)
-- [Automatic checks (CI)](.github/workflows/python.yml), on Python 3.11 and 3.13
-
-The repository holds the code, tests, image lists and summary numbers. The images, labels and model files stay on my own computer, because SoccerNet data is meant for research only. To rerun everything, request access through SoccerNet.
-
-*I built the code together with AI assistants. A second model reviewed each change before it was merged. You can see this in the pull requests.*
+Built with the help of coding agents; design, evaluation and decisions are mine.
