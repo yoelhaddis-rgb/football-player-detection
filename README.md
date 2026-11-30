@@ -65,4 +65,4 @@ Every step, setting and scoring rule is in [`docs/reproduce.md`](docs/reproduce.
 - SoccerNet GSR-2025 data is listed under GPL-3.0 and is for research use; no SoccerNet frames are published here.
 - Example photo: CC BY-SA 4.0, see the credit above.
 
-Built with the help of coding agents; design, evaluation and decisions are mine.
+Code mostly written by coding agents in a ticket, build and independent-review workflow I set up (logs in docs/internal). I chose the questions, metrics, goals and what to accept, and labelled the 30 own frames myself.
